@@ -31,3 +31,5 @@ jobs:
       - name: Reproduce measured reports
         if: hashFiles('scripts/replay.py') != ''
         run: uv run --no-project --python 3.12 python -B scripts/replay.py out/replay
+      - name: Recompute fixed-work answers with the independent C reference
+        run: uv run --no-project --python 3.12 python -B scripts/check_reference.py out/replay

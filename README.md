@@ -18,6 +18,12 @@ Use Python 3.12. The replay verifies checksums, Wattch traces, recorded test res
 python3.12 -B scripts/replay.py out/replay
 ```
 
+For a second check, compile the trusted [C reference](tools/e44/workers/oracle.c) with a C17 compiler and regenerate all 24,606 expected answers. This step is separate from the Python-only replay.
+
+```sh
+python3.12 -B scripts/check_reference.py out/replay
+```
+
 The [method](experiments/exp44-method.md) explains how to rerun hardware trials. [Decision record](experiments/exp44.md) describes the thresholds and scope. The controller's [original extraction rule](tools/e44/grader.py) is frozen for reproducibility. Use the [separate diagnostic](scripts/e44_parser.py) when interpreting its failures.
 
 ## Evidence map
