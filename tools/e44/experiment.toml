@@ -1,0 +1,15 @@
+id = "e44-blood-mac-v1"
+question = "Do warm computation, queued completion and time to passing code tell the same story?"
+decision_rule = "Direction only with unanimous pairs and a median gap above 10 percent. A larger agent comparison requires at least two passes in each set of three per task and language."
+
+[params]
+seeds = [4401, 4402, 4403]
+languages = ["blood", "rust", "cpp", "python", "js"]
+jobs = 4096
+events = 33554432
+slot_s = 6
+long_jobs = 4
+long_events = 1073741824
+long_slot_s = 10
+gap_ratio = 0.10
+min_agent_passes = 2

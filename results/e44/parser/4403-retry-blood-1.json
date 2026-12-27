@@ -1,0 +1,11 @@
+{
+  "image": "sha256:c475a378d3a63ee00427c86337801996919f97942f39d58250a932b2858430c7",
+  "result": {
+    "build_ns": 248139042,
+    "diagnostic": "[load] rejected old_syntax: `let mut` was removed; write `let` instead (locals are mutable until borrowed) (main.blood) at main.blood:7:9\n --> main.blood:7:9\n  |\n7 |     let mut jobs: Vec<(u64, u64, u64)> = []\n",
+    "run_ns": 0,
+    "stage": "build",
+    "status": 1
+  },
+  "sha256": "b19ac53c4bf7af3aeec62b5a9d04ccbe8f1481a0a8219ce63f0c6de925af9ada"
+}

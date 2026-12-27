@@ -1,0 +1,12 @@
+4401-backlog-blood-1 compile pass 9.362
+4401-retry-blood-1 compile build 25.07
+4402-backlog-blood-1 compile pass 9.076
+4402-retry-blood-1 compile build 32.797
+4402-retry-blood-2 compile build 67.877
+4402-retry-blood-3 compile build 101.421
+4403-retry-blood-1 compile build 31.421
+4403-retry-blood-2 compile build 66.679
+4403-retry-blood-3 compile build 100.353
+control-union control pass control
+control-retry control pass control
+9 changed extractions, 2 passing on replay. Seconds end at original receipt, before compilation.

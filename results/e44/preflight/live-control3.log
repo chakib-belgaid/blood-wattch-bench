@@ -1,0 +1,19 @@
+test_bad_cache_and_usage (test_e44_agent.Agent.test_bad_cache_and_usage) ... ok
+test_bounded_repairs (test_e44_agent.Agent.test_bounded_repairs) ... ok
+test_disjoint_challenge (test_e44_agent.Agent.test_disjoint_challenge) ... ok
+test_judges (test_e44_agent.Agent.test_judges) ... ok
+test_plan_and_extract (test_e44_agent.Agent.test_plan_and_extract) ... ok
+test_sandbox_controls (test_e44_agent.Agent.test_sandbox_controls) ... ok
+test_bad_windows (test_e44_meter.Intervals.test_bad_windows) ... ok
+test_partial_edges_separate_channels (test_e44_meter.Intervals.test_partial_edges_separate_channels) ... ok
+test_reject_modified_trace (test_e44_meter.Intervals.test_reject_modified_trace) ... ok
+test_decision (test_e44_replay.Replay.test_decision) ... ok
+test_recompute_answer_and_time (test_e44_replay.Replay.test_recompute_answer_and_time) ... ok
+test_reject_bad_jobs (test_e44_replay.Replay.test_reject_bad_jobs) ... ok
+test_real_workers_and_fifo (test_e44_runtime.Plan.test_real_workers_and_fifo) ... ok
+test_schedule (test_e44_runtime.Plan.test_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 13.314s
+
+OK

@@ -1,0 +1,420 @@
+{
+  "by_task": {
+    "backlog": {
+      "blood": {
+        "affected": 2,
+        "all_spent_s": 77.089442042,
+        "attempts": 7,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 4563,
+        "median_text_s": 9.275515084,
+        "median_verdict_s": 32.566809375,
+        "outcomes": {
+          "compile": 4,
+          "pass": 3
+        },
+        "output_tokens": 1058,
+        "recovered": 2,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 1
+      },
+      "cpp": {
+        "affected": 0,
+        "all_spent_s": 26.168452207999998,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1140,
+        "median_text_s": 7.69175675,
+        "median_verdict_s": 8.771181708,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 370,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      },
+      "js": {
+        "affected": 0,
+        "all_spent_s": 25.787618458,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1032,
+        "median_text_s": 7.424089042,
+        "median_verdict_s": 7.665633709,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 411,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      },
+      "python": {
+        "affected": 0,
+        "all_spent_s": 69.469127876,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1026,
+        "median_text_s": 24.936200917,
+        "median_verdict_s": 25.242178709,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 1214,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      },
+      "rust": {
+        "affected": 0,
+        "all_spent_s": 29.976494416,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1125,
+        "median_text_s": 9.429362708,
+        "median_verdict_s": 10.007433166,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 472,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      }
+    },
+    "retry": {
+      "blood": {
+        "affected": 7,
+        "all_spent_s": 283.638230292,
+        "attempts": 9,
+        "first_response_passes_with_fence_fix": 0,
+        "input_tokens": 10493,
+        "median_text_s": null,
+        "median_verdict_s": null,
+        "outcomes": {
+          "compile": 9
+        },
+        "output_tokens": 4622,
+        "recovered": 0,
+        "solved": 0,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 0
+      },
+      "cpp": {
+        "affected": 0,
+        "all_spent_s": 384.19515508300003,
+        "attempts": 9,
+        "first_response_passes_with_fence_fix": 0,
+        "input_tokens": 11947,
+        "median_text_s": null,
+        "median_verdict_s": null,
+        "outcomes": {
+          "execution": 5,
+          "length": 1,
+          "public": 3
+        },
+        "output_tokens": 6201,
+        "recovered": 0,
+        "solved": 0,
+        "timeouts": 2,
+        "trials": 3,
+        "v1_first_pass": 0
+      },
+      "js": {
+        "affected": 0,
+        "all_spent_s": 240.020207958,
+        "attempts": 6,
+        "first_response_passes_with_fence_fix": 1,
+        "input_tokens": 5769,
+        "median_text_s": 65.80728318749999,
+        "median_verdict_s": 66.2432153955,
+        "outcomes": {
+          "execution": 1,
+          "format": 1,
+          "pass": 2,
+          "public": 2
+        },
+        "output_tokens": 4058,
+        "recovered": 0,
+        "solved": 2,
+        "timeouts": 1,
+        "trials": 3,
+        "v1_first_pass": 1
+      },
+      "python": {
+        "affected": 0,
+        "all_spent_s": 217.59309991700002,
+        "attempts": 6,
+        "first_response_passes_with_fence_fix": 1,
+        "input_tokens": 4684,
+        "median_text_s": 48.896339562499996,
+        "median_verdict_s": 49.22382475,
+        "outcomes": {
+          "execution": 3,
+          "pass": 2,
+          "public": 1
+        },
+        "output_tokens": 3517,
+        "recovered": 0,
+        "solved": 2,
+        "timeouts": 3,
+        "trials": 3,
+        "v1_first_pass": 1
+      },
+      "rust": {
+        "affected": 0,
+        "all_spent_s": 304.854345959,
+        "attempts": 9,
+        "first_response_passes_with_fence_fix": 0,
+        "input_tokens": 10067,
+        "median_text_s": null,
+        "median_verdict_s": null,
+        "outcomes": {
+          "compile": 1,
+          "execution": 2,
+          "public": 6
+        },
+        "output_tokens": 4899,
+        "recovered": 0,
+        "solved": 0,
+        "timeouts": 2,
+        "trials": 3,
+        "v1_first_pass": 0
+      }
+    },
+    "union": {
+      "blood": {
+        "affected": 0,
+        "all_spent_s": 109.05960141599999,
+        "attempts": 9,
+        "first_response_passes_with_fence_fix": 0,
+        "input_tokens": 6671,
+        "median_text_s": null,
+        "median_verdict_s": null,
+        "outcomes": {
+          "compile": 9
+        },
+        "output_tokens": 1627,
+        "recovered": 0,
+        "solved": 0,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 0
+      },
+      "cpp": {
+        "affected": 0,
+        "all_spent_s": 55.214610583,
+        "attempts": 5,
+        "first_response_passes_with_fence_fix": 2,
+        "input_tokens": 2462,
+        "median_text_s": 9.614016792,
+        "median_verdict_s": 10.801634042,
+        "outcomes": {
+          "hidden": 2,
+          "pass": 3
+        },
+        "output_tokens": 800,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 2
+      },
+      "js": {
+        "affected": 0,
+        "all_spent_s": 26.124868042000003,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1029,
+        "median_text_s": 8.586102625,
+        "median_verdict_s": 9.000335292,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 418,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      },
+      "python": {
+        "affected": 0,
+        "all_spent_s": 15.978150208,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1023,
+        "median_text_s": 5.090034417,
+        "median_verdict_s": 5.282258625,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 236,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      },
+      "rust": {
+        "affected": 0,
+        "all_spent_s": 30.164971333,
+        "attempts": 3,
+        "first_response_passes_with_fence_fix": 3,
+        "input_tokens": 1122,
+        "median_text_s": 9.530170375,
+        "median_verdict_s": 10.060055042,
+        "outcomes": {
+          "pass": 3
+        },
+        "output_tokens": 477,
+        "recovered": 0,
+        "solved": 3,
+        "timeouts": 0,
+        "trials": 3,
+        "v1_first_pass": 3
+      }
+    }
+  },
+  "languages": {
+    "blood": {
+      "affected": 9,
+      "all_spent_s": 469.78727375,
+      "attempts": 25,
+      "first_response_passes_with_fence_fix": 3,
+      "input_tokens": 21727,
+      "median_text_s": 9.275515084,
+      "median_verdict_s": 32.566809375,
+      "outcomes": {
+        "compile": 22,
+        "pass": 3
+      },
+      "output_tokens": 7307,
+      "recovered": 2,
+      "solved": 3,
+      "timeouts": 0,
+      "trials": 9,
+      "v1_first_pass": 1
+    },
+    "cpp": {
+      "affected": 0,
+      "all_spent_s": 465.578217874,
+      "attempts": 17,
+      "first_response_passes_with_fence_fix": 5,
+      "input_tokens": 15549,
+      "median_text_s": 8.471799125,
+      "median_verdict_s": 9.694633374999999,
+      "outcomes": {
+        "execution": 5,
+        "hidden": 2,
+        "length": 1,
+        "pass": 6,
+        "public": 3
+      },
+      "output_tokens": 7371,
+      "recovered": 0,
+      "solved": 6,
+      "timeouts": 2,
+      "trials": 9,
+      "v1_first_pass": 5
+    },
+    "js": {
+      "affected": 0,
+      "all_spent_s": 291.932694458,
+      "attempts": 12,
+      "first_response_passes_with_fence_fix": 7,
+      "input_tokens": 7830,
+      "median_text_s": 8.653167396,
+      "median_verdict_s": 9.0175620835,
+      "outcomes": {
+        "execution": 1,
+        "format": 1,
+        "pass": 8,
+        "public": 2
+      },
+      "output_tokens": 4887,
+      "recovered": 0,
+      "solved": 8,
+      "timeouts": 1,
+      "trials": 9,
+      "v1_first_pass": 7
+    },
+    "python": {
+      "affected": 0,
+      "all_spent_s": 303.040378001,
+      "attempts": 12,
+      "first_response_passes_with_fence_fix": 7,
+      "input_tokens": 6733,
+      "median_text_s": 12.80348,
+      "median_verdict_s": 13.086047854,
+      "outcomes": {
+        "execution": 3,
+        "pass": 8,
+        "public": 1
+      },
+      "output_tokens": 4967,
+      "recovered": 0,
+      "solved": 8,
+      "timeouts": 3,
+      "trials": 9,
+      "v1_first_pass": 7
+    },
+    "rust": {
+      "affected": 0,
+      "all_spent_s": 364.995811708,
+      "attempts": 15,
+      "first_response_passes_with_fence_fix": 6,
+      "input_tokens": 12314,
+      "median_text_s": 9.478092416500001,
+      "median_verdict_s": 10.033744104,
+      "outcomes": {
+        "compile": 1,
+        "execution": 2,
+        "pass": 6,
+        "public": 6
+      },
+      "output_tokens": 5848,
+      "recovered": 0,
+      "solved": 6,
+      "timeouts": 2,
+      "trials": 9,
+      "v1_first_pass": 6
+    }
+  },
+  "overall": {
+    "affected": 9,
+    "all_spent_s": 1895.334375791,
+    "attempts": 81,
+    "first_response_passes_with_fence_fix": 28,
+    "input_tokens": 64153,
+    "median_text_s": 9.275515084,
+    "median_verdict_s": 10.060055042,
+    "outcomes": {
+      "compile": 23,
+      "execution": 11,
+      "format": 1,
+      "hidden": 2,
+      "length": 1,
+      "pass": 31,
+      "public": 12
+    },
+    "output_tokens": 30380,
+    "recovered": 2,
+    "solved": 31,
+    "timeouts": 8,
+    "trials": 45,
+    "v1_first_pass": 26
+  }
+}

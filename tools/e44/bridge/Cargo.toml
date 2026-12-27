@@ -1,0 +1,10 @@
+[package]
+name = "e44-macmon"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+wattch-core = "=0.6.2"
+wattch-daemon = "=0.6.2"
+serde_json = "1"

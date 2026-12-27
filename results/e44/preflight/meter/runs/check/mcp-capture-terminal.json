@@ -1,0 +1,24 @@
+{
+  "state": "complete",
+  "schema_version": 1,
+  "capture_id": "cap-18f4e55efffe0aa0-17f20-1",
+  "run_id": "check",
+  "termination_reason": "stopped",
+  "interval_ms": 20,
+  "selected_source_ids": [
+    1,
+    2,
+    3
+  ],
+  "start_event_id": "cap-18f4e55efffe0aa0-17f20-1-window-start",
+  "start_monotonic_ns": 479177125,
+  "end_event_id": "cap-18f4e55efffe0aa0-17f20-1-window-end",
+  "end_monotonic_ns": 2501175500,
+  "tail_complete": true,
+  "tail_target_monotonic_ns": 2501175500,
+  "tail_last_monotonic_ns": 2578996875,
+  "tail_incomplete_source_ids": [],
+  "batches_sent": 95,
+  "samples_sent": 66,
+  "completed_unix_ns": 1798314349631611000
+}

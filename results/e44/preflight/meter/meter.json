@@ -1,0 +1,10 @@
+{
+  "macmon_sha256": "9e55b6ca4d2c14ded8df460216fd2c94150b61cf3054de4c23b093175d6819c7",
+  "period_ms": 100,
+  "poll_ms": 20,
+  "server": {
+    "name": "wattch-mcp",
+    "title": "Wattch raw telemetry",
+    "version": "0.6.2"
+  }
+}
