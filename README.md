@@ -8,7 +8,7 @@ Three experiments on one Apple M5 compare Blood 0.0.24, Rust, C++, CPython and N
 | What did a deeper queue buy? | With one Blood worker, raising the limit from 1 to 32 outstanding jobs increased throughput 1.40× and p95 latency 17.16× by median paired ratio. |
 | How often did Qwen4 produce passing code? | 31 of 45 trials. Every accepted answer passed 1,000 additional cases. A parsing bug delayed recognition of two correct Blood answers. |
 
-**Start with the [recorded results](results/e44/analysis/REPORT.md) and [parser audit](results/e44/parser-audit.txt).** Host GPU activity was already saturated before the model started. The CPU and GPU estimates describe this shared machine.
+**Read the [blog draft](BLOG.md), [agent timing comparison](results/e44/agent-times.md) and [full report](results/e44/analysis/REPORT.md).** Host GPU activity was already saturated before the model started. The CPU and GPU estimates describe this shared machine.
 
 ## Reproduce the results
 
@@ -34,3 +34,11 @@ The [method](experiments/exp44-method.md) explains how to rerun hardware trials.
 * [Trial CSV](results/e44/analysis/agent.csv), [attempts](results/e44/diagnostic/attempts.csv), [independent verification](results/e44/verification.txt) and [full archives](results/e44/evidence).
 
 The archives contain model responses as **untrusted data**. The offline replay reads them without running them. Only the disposable container workflow should execute submissions. The weights, toolchain binaries and local server logs are excluded.
+
+## Article figures
+
+The [plotting script](scripts/figures.py) reads the recorded CSVs and writes the three PNGs in `figures/`. Regenerating the plots is optional and separate from the byte-for-byte data replay.
+
+```sh
+uv run --no-project --python 3.12 --with matplotlib==3.11.2 python -B scripts/figures.py
+```
