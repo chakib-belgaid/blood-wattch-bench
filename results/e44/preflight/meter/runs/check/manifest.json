@@ -1,0 +1,75 @@
+{
+  "run_id": "check",
+  "node_id": "local",
+  "protocol_version": "0.4.0",
+  "clock_instance_id": "wattch-clock-17f13-18f4e55ee9259780-0",
+  "wattch_version": "0.6.2",
+  "created_unix_ns": 1798314347412283000,
+  "sources": [
+    {
+      "local_source_id": 1,
+      "source_uid": "local/macmon/cpu_power",
+      "node_id": "local",
+      "backend": "e44-macmon",
+      "kind": "CPU_POWER",
+      "unit": "WATT",
+      "temporality": "GAUGE",
+      "evidence_class": "TOOL_DERIVED_ESTIMATE",
+      "source_path": "pipe/cpu_power",
+      "parent_source_uid": null,
+      "clock_domain": "monotonic",
+      "sampling_mode": "PERIODIC",
+      "nominal_period_ns": 100000000,
+      "max_value": null,
+      "resolution": null,
+      "labels": {
+        "semantics": "reported estimate, native duration unavailable"
+      }
+    },
+    {
+      "local_source_id": 2,
+      "source_uid": "local/macmon/gpu_power",
+      "node_id": "local",
+      "backend": "e44-macmon",
+      "kind": "GPU_POWER",
+      "unit": "WATT",
+      "temporality": "GAUGE",
+      "evidence_class": "TOOL_DERIVED_ESTIMATE",
+      "source_path": "pipe/gpu_power",
+      "parent_source_uid": null,
+      "clock_domain": "monotonic",
+      "sampling_mode": "PERIODIC",
+      "nominal_period_ns": 100000000,
+      "max_value": null,
+      "resolution": null,
+      "labels": {
+        "semantics": "reported estimate, native duration unavailable"
+      }
+    },
+    {
+      "local_source_id": 3,
+      "source_uid": "local/macmon/sample_number",
+      "node_id": "local",
+      "backend": "e44-macmon",
+      "kind": "OTHER",
+      "unit": "COUNTER",
+      "temporality": "CUMULATIVE",
+      "evidence_class": "OS_TELEMETRY",
+      "source_path": "pipe/sample_number",
+      "parent_source_uid": null,
+      "clock_domain": "monotonic",
+      "sampling_mode": "PERIODIC",
+      "nominal_period_ns": 100000000,
+      "max_value": null,
+      "resolution": null,
+      "labels": {
+        "semantics": "recorder row number"
+      }
+    }
+  ],
+  "labels": {
+    "stage": "unscored",
+    "wattch.clock_instance_id": "wattch-clock-17f13-18f4e55ee9259780-0",
+    "wattch.mcp.capture_id": "cap-18f4e55efffe0aa0-17f20-1"
+  }
+}
