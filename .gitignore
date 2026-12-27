@@ -1,0 +1,13 @@
+.log.md
+.env
+.env.*
+.DS_Store
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+out/
+target/
+*.gguf
+*.safetensors
+*.pem

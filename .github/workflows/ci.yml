@@ -1,0 +1,33 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/out/target
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv python install 3.12
+      - name: Python formatting and lint
+        run: |
+          uvx ruff@0.17.8 format --check .
+          uvx ruff@0.17.8 check .
+      - name: Tests without model downloads
+        run: uv run --no-project --python 3.12 python -B -m unittest discover -s tests -v
+      - name: Rust bridge and worker
+        if: hashFiles('tools/e44/bridge/Cargo.toml') != ''
+        run: |
+          rustfmt --check --edition 2021 tools/e44/workers/worker.rs
+          cd tools/e44/bridge
+          cargo fmt --check
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --locked
+      - name: Reproduce measured reports
+        if: hashFiles('scripts/replay.py') != ''
+        run: uv run --no-project --python 3.12 python -B scripts/replay.py out/replay
