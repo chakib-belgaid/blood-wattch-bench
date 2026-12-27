@@ -2,6 +2,8 @@
 
 [Registered decision](exp44.md) · [Workers](../tools/e44/workers) · [Prompts and tests](../tools/e44/tasks.py) · [Replay](../scripts/analyze-44-blood.py)
 
+> **Read before replicating.** This is the original experiment. Its code-block parser can discard a function signature on the same line as the opening fence. The [timing supplement](../results/e44/agent-times.md) separates answer receipt from live acceptance. The [audit](../scripts/e44_parser.py) rechecks the affected submissions without changing the registered run.
+
 ## What is compared
 
 The first two experiments use hand-written programs. The third uses fresh model outputs. Never infer the performance of model-written code from the first two.

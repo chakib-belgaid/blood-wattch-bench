@@ -5,6 +5,7 @@ import subprocess as sp
 import sys
 from pathlib import Path
 
+from agent_times import report
 from e44_evidence import STAGES, unpack
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -37,9 +38,14 @@ def main(out):
         raw = run(script, data / "agent", folder, "--replay")
         if raw != (RESULTS / log).read_bytes():
             raise ValueError(f"{log} differs")
+        (out / log).write_bytes(raw)
         print(raw.decode().splitlines()[-1])
     run("e44_summary.py", data, RESULTS / "parser", out / "diagnostic")
     compare(out, "diagnostic")
+    times = out / "agent-times.md"
+    times.write_text(report(out))
+    if times.read_bytes() != (RESULTS / times.name).read_bytes():
+        raise ValueError("agent timing supplement differs")
     print("All measured and diagnostic reports match byte for byte.")
 
 
