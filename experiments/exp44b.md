@@ -32,6 +32,18 @@ Qwen4 sometimes started the function immediately after the opening Markdown back
 
 [Regression tests](../tests/test_e44b_source.py) run the extractor over all 81 earlier attempts. Exactly nine extractions changed. The [pilot audit](../results/e44/parser-audit.txt) found two of the nine passed when regraded. For the Blood backlog, the [comparison script](../scripts/check-44b-extraction.py) checks the first request and final answer text against the corresponding first attempt in the new run. It also checks the actual new submission against the previously accepted bytes. The two nights had different background activity. The number of retries changed, but subtracting the two elapsed times cannot isolate the effect of this code change.
 
+## An interval failure after the fix
+
+The compiler received a complete function in the first Blood interval trial for seed 4401. Qwen4’s function already declared `t` as a `u64`. Qwen4 first wrote `covered[t as usize]`. The diagnostic suggested `.to_u64()`. The next answer used `covered[t.to_u64()]` and the compiler reported that `u64` had no such method. On the third try the submitted source was byte-for-byte identical to the first. All three builds failed. Glimmer used `seen[t] = 1` and passed on the first attempt.
+
+The [attempts](../results/e44b/analysis/attempts.csv) contain a source digest for each submission. To read the actual function and feedback for these two trials without executing them, run this from the repository root.
+
+```sh
+for model in qwen4 glimmer; do
+  tar -xOf "results/e44b/evidence/4401-$model/agent.tar.gz" "agent/cells/4401-$model-union-blood.json" | python3.12 -m json.tool
+done
+```
+
 ## What stayed fixed
 
 The [configuration](../tools/e44b/experiment.toml), [method digest](../results/e44b/preflight/method.json), [machine](../results/e44b/preflight/host.json) and [unscored controls](../results/e44b/preflight/controls.json) record the setup. I used one 32 GB Apple M5, macOS 27.3.1, Python 3.12.16 and llama.cpp build b13368-7b923e60a. I served one warm UD-Q3_K_XL GGUF deployment at a time with an 8,192-token context and no prompt cache.

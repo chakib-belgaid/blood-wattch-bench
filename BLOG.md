@@ -2,6 +2,8 @@
 
 *Blood on Apple Silicon · Part 1*
 
+> **December 28 update.** This is the original pilot with the faulty parser. The [corrected trial results](results/e44b/analysis/REPORT.md) cover Qwen4, Muse Glimmer 1.5 and Inkling 2 Mini. The [cross-run comparison](results/e44b/parser-check.md) checks which code reached the judge.
+
 I asked Qwen4 to write a function in [Blood](https://github.com/anomalyco/blood/releases/tag/v0.0.24). The first answer arrived after **9.36 seconds**. My benchmark reported two compilation errors and finally accepted the third answer at **33.03 seconds**.
 
 I compared the first and third functions. Once I removed the Markdown backticks around the first one, **all 416 bytes matched**.
