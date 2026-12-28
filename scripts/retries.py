@@ -1,11 +1,15 @@
 """Descriptive breakdown of the second and third tries in the corrected run."""
 
 import csv
+import hashlib
+import json
+import tarfile
 from collections import Counter
 from decimal import Decimal
 from pathlib import Path
 
 MODELS = {"qwen4": "Qwen4", "glimmer": "Muse Glimmer 1.5", "inkling": "Inkling 2 Mini"}
+EVIDENCE = Path(__file__).resolve().parents[1] / "results/e44b/evidence"
 
 
 def seconds(rows):
@@ -14,6 +18,76 @@ def seconds(rows):
 
 def successes(rows):
     return sum(r["verdict"] == "pass" for r in rows)
+
+
+def first_empty(attempts):
+    """A length stop can also leave partial code. Check the actual final text."""
+    for number, attempt in enumerate(attempts, 1):
+        if attempt["judge"]["verdict"] != "length":
+            continue
+        choice = attempt["reply"]["choices"][0]
+        if (
+            choice["finish_reason"] == "length"
+            and attempt["reply"]["usage"]["completion_tokens"]
+            == attempt["request"]["max_tokens"]
+            and not choice["message"]["content"]
+        ):
+            return number
+    return None
+
+
+def inkling_stops(trials):
+    stops = {}
+    inkling = {k: t for k, t in trials.items() if t["model"] == "inkling"}
+    for seed in sorted({t["seed"] for t in inkling.values()}):
+        folder = EVIDENCE / f"{seed}-inkling"
+        hashes = json.loads((folder / "agent.sha256.json").read_bytes())
+        with tarfile.open(folder / "agent.tar.gz") as tape:
+            for name, trial in inkling.items():
+                if trial["seed"] != seed:
+                    continue
+                member = f"agent/cells/{name}.json"
+                raw = tape.extractfile(member).read()
+                if hashlib.sha256(raw).hexdigest() != hashes[member]:
+                    raise ValueError(f"changed evidence for {name}")
+                rows = json.loads(raw)["attempts"]
+                if "/".join(r["judge"]["verdict"] for r in rows) != trial["outcomes"]:
+                    raise ValueError(f"changed outcomes for {name}")
+                if stop := first_empty(rows):
+                    stops[name] = stop
+    return stops
+
+
+def after_empty(trials, attempts):
+    stops = inkling_stops(trials)
+    later = [
+        a for a in attempts if a["id"] in stops and int(a["attempt"]) > stops[a["id"]]
+    ]
+    total = round(seconds(later))
+    lines = [
+        "## After an empty answer",
+        "",
+        f"In {len(stops)} Inkling trials, at least one attempt used the full budget and returned empty final text. "
+        f"The {len(later)} attempts after the first such reply in each trial took {total // 60} minutes and {total % 60} seconds and added {successes(later)} passes.",
+        "",
+        "| Task | Affected trials | Later attempts | Later passes | Later seconds |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for task in ("backlog", "union", "retry"):
+        ids = {tid for tid in stops if trials[tid]["task"] == task}
+        subset = [a for a in later if a["id"] in ids]
+        lines.append(
+            f"| {task} | {len(ids)} | {len(subset)} | {successes(subset)} | {seconds(subset):.2f} |"
+        )
+    lines += [
+        "",
+        "I checked final text in the [recordings](evidence) because a length stop can leave a partial answer. "
+        "I counted from the verdict on the first empty length stop to the end of each trial. "
+        "The two later passes were both in Blood, on the queue and interval problems for seed 4401. "
+        "These durations are included in retry time above. I did not test a different stopping rule.",
+        "",
+    ]
+    return lines
 
 
 def retry_report(folder):
@@ -69,6 +143,7 @@ def retry_report(folder):
     )
     lines += [
         "",
+        *after_empty(trials, attempts),
         "## Two ways of counting the same time",
         "",
         f"Trials ending without a pass took {failed / 60:.2f} of {elapsed / 60:.2f} minutes ({100 * failed / elapsed:.1f}%). "

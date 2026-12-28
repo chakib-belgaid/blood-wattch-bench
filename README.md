@@ -20,7 +20,9 @@ Both medians start at the initial request. **Reply** ends when the passing answe
 
 <img src="figures/outcomes.svg" width="600" alt="Outcomes by seed. All 45 queue trials passed, 42 of 45 interval trials passed and 18 of 45 scheduler trials passed. The open circles show the six trials that needed another attempt.">
 
-The 30 unsolved trials took **99.33 of 184.26 minutes**. All 45 Inkling scheduler attempts reached the token limit with empty final text. Across all deployments, [67 retries added six passes](results/e44b/retries.md). Nine of 45 model, task and language combinations missed the minimum of two passes in three for a larger study. [Matched comparisons](results/e44b/analysis/paired.csv) apply only where both deployments passed all three seeds. The shared host and 17 rejected energy windows limit the power analysis.
+The 30 unsolved trials took **99.33 of 184.26 minutes**. Across all deployments, [67 retries added six passes](results/e44b/retries.md). All 45 Inkling scheduler attempts reached the token limit with empty final text. Yet in two other Blood trials, [Inkling passed on the next try after an empty answer](results/e44b/retries.md#after-an-empty-answer).
+
+Nine of 45 model, task and language combinations missed the minimum of two passes in three for a larger study. [Matched comparisons](results/e44b/analysis/paired.csv) apply only where both deployments passed all three seeds. The shared host and 17 rejected energy windows limit the power analysis.
 
 ## What the parser changed
 

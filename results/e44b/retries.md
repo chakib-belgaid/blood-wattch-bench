@@ -25,6 +25,18 @@ Across 135 trials, 67 retries took 72.64 minutes and added 6 passes. Dividing th
 | 4402-inkling-union-blood | length/pass | 149.31 |
 | 4402-qwen4-retry-python | public/pass | 48.61 |
 
+## After an empty answer
+
+In 17 Inkling trials, at least one attempt used the full budget and returned empty final text. The 32 attempts after the first such reply in each trial took 55 minutes and 32 seconds and added 2 passes.
+
+| Task | Affected trials | Later attempts | Later passes | Later seconds |
+|---|---:|---:|---:|---:|
+| backlog | 1 | 1 | 1 | 76.80 |
+| union | 1 | 1 | 1 | 64.69 |
+| retry | 15 | 30 | 0 | 3190.67 |
+
+I checked final text in the [recordings](evidence) because a length stop can leave a partial answer. I counted from the verdict on the first empty length stop to the end of each trial. The two later passes were both in Blood, on the queue and interval problems for seed 4401. These durations are included in retry time above. I did not test a different stopping rule.
+
 ## Two ways of counting the same time
 
 Trials ending without a pass took 99.33 of 184.26 minutes (53.9%). That includes their first attempts. Retry time counts the second and third attempts in both successful and unsuccessful trials. The two totals overlap.

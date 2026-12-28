@@ -40,6 +40,15 @@ def interval_attempts(model):
 
 
 class Results(unittest.TestCase):
+    def test_time_after_first_empty_length_stop(self):
+        # A partial reply at the cap is not empty. Count from the next
+        # attempt in 4401-inkling-union-blood, and only once per trial.
+        report = (OUT / "retries.md").read_text()
+        self.assertIn("| backlog | 1 | 1 | 1 | 76.80 |", report)
+        self.assertIn("| union | 1 | 1 | 1 | 64.69 |", report)
+        self.assertIn("| retry | 15 | 30 | 0 | 3190.67 |", report)
+        self.assertIn("55 minutes and 32 seconds", report)
+
     def test_summary(self):
         readme = (ROOT / "README.md").read_text()
         trials = rows(OUT / "analysis/trials.csv")
