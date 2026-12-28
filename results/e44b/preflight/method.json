@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "scripts/analyze-44-blood.py": "41705ed0ebf5d98a4e22c4e588aaca1a3fd0ee90ac4c25d67818a8f85bf5ef72",
+    "scripts/e44_evidence.py": "327c8cdba6b131f9dae35aba2480a720e28381872aaee9680a357fb354506568",
+    "scripts/verify-44-blood.py": "937208cfcef35d6f5d7cd2d191b4266a651df385b8fd6777040d28628042abbe",
+    "tools/e44": "7b183a894a1e5e0eae373ca5c3f4762d08ff90b7a857ee802ddb6326f5e22698",
+    "tools/e44b/__init__.py": "78e8cc4840a160567b1e9ae6d92d63c82abee1ce397259fc5e7db97ede374a57",
+    "tools/e44b/deployment.py": "9ce42d5fca00fb90d486d24b42bd1e3368b1fc7a63a9ff62efef82a7af343d4a",
+    "tools/e44b/experiment.toml": "f3cd44e323c497857ef19bcbe65ed793101648e9fa7c162f77633098d6fe60ef",
+    "tools/e44b/plan.py": "414008bf154a62c23cdeadd8f1c80d45855d6d6e9e320815d334ad4abfc2e2ca",
+    "tools/e44b/replay.py": "558dea24c62759f72483829274a340c66d5ab5cf4e1d081e421c347c7bfa0632",
+    "tools/e44b/report.py": "ef7c58e69e8700b58f08c83c6bf4b6ba7ac17263cfe247eec37d35e2417a98af",
+    "tools/e44b/run.py": "71e1c8d276dcdcfc01097e8ff11754c963d84740afb5a7fa45f9aaae136e6396",
+    "tools/e44b/source.py": "a2b4e7f9a8a9966c0dd16df552191c4415cad5135121890abae128d83ae8d827",
+    "tools/e44b/trial.py": "71b202f39ff50e43cfb99bff4a1af7b58a91b4e05ff2b6317d13b27e9a759411"
+  },
+  "sha256": "47905123f6188e27d09e4e0ad0e0dc7943e0d5c9e31784e74d6b6a7b88a8063f"
+}

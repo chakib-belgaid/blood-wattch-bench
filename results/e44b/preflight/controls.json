@@ -1,0 +1,221 @@
+{
+  "glimmer": {
+    "answers": [
+      "READY",
+      "READY",
+      "SECOND"
+    ],
+    "completion_tokens": [
+      19,
+      19,
+      52
+    ],
+    "reasoning_present": [
+      true,
+      true,
+      true
+    ],
+    "reply_files_sha256": [
+      "f9ea5e299ed1bb729e04ee797a49d0c295227e8b449c54f92637841346359636",
+      "d0269fb7552176465c0ee3be4e6c5fd72480d0766d7bf3e61d5afd92aa6da4bc"
+    ],
+    "server": {
+      "build": "b13368-7b923e60a",
+      "command": [
+        "llama-server",
+        "-m",
+        "Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf",
+        "--alias",
+        "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "auto",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "image": "sha256:c475a378d3a63ee00427c86337801996919f97942f39d58250a932b2858430c7",
+      "model": {
+        "files": [
+          "Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf"
+        ],
+        "name": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+        "reasoning": "auto",
+        "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+        "sha256": [
+          "8a52c27e22b8b87391d601a379ba122d27dc7e23b97ac7a477e85ea34cf8e5e0"
+        ],
+        "template": {
+          "reasoning_effort": "low"
+        }
+      },
+      "slots": 1
+    }
+  },
+  "inkling": {
+    "answers": [
+      "READY",
+      "READY",
+      "SECOND"
+    ],
+    "completion_tokens": [
+      41,
+      37,
+      41
+    ],
+    "reasoning_present": [
+      true,
+      true,
+      true
+    ],
+    "reply_files_sha256": [
+      "7e7c9ac87ae27218712f33e8b1ad0472c8690e1ec7d7aff2161f88f393a8ba64",
+      "3ceceed61cd66bb678626db082ebdefe120a34d8a3094be108412959c378a278"
+    ],
+    "server": {
+      "build": "b13368-7b923e60a",
+      "command": [
+        "llama-server",
+        "-m",
+        "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+        "--alias",
+        "Inkling-2-Mini-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "auto",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "image": "sha256:c475a378d3a63ee00427c86337801996919f97942f39d58250a932b2858430c7",
+      "model": {
+        "files": [
+          "Inkling-2-Mini-UD-Q3_K_XL.gguf"
+        ],
+        "name": "Inkling-2-Mini-UD-Q3_K_XL",
+        "reasoning": "auto",
+        "repo": "unsloth/Inkling-2-Mini-GGUF",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "sha256": [
+          "e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639"
+        ],
+        "template": {
+          "reasoning_effort": "none"
+        }
+      },
+      "slots": 1
+    }
+  },
+  "qwen4": {
+    "answers": [
+      "READY",
+      "READY",
+      "SECOND"
+    ],
+    "completion_tokens": [
+      2,
+      2,
+      2
+    ],
+    "reasoning_present": [
+      false,
+      false,
+      false
+    ],
+    "reply_files_sha256": [
+      "df09b639244d150bf9c6708099f9bacceabd8f62cac9cc8aaee5ab9bc02726e4",
+      "a6f93952215705fce6492948aed05d3aeb1ebe1d807b83ff50b64b87dd676ffb"
+    ],
+    "server": {
+      "build": "b13368-7b923e60a",
+      "command": [
+        "llama-server",
+        "-m",
+        "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+        "--alias",
+        "Qwen4-35B-A3B-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "off",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "image": "sha256:c475a378d3a63ee00427c86337801996919f97942f39d58250a932b2858430c7",
+      "model": {
+        "files": [
+          "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+          "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf"
+        ],
+        "name": "Qwen4-35B-A3B-UD-Q3_K_XL",
+        "reasoning": "off",
+        "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+        "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+        "sha256": [
+          "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+          "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+        ],
+        "template": {
+          "enable_thinking": false,
+          "reasoning_effort": "off"
+        }
+      },
+      "slots": 1
+    }
+  }
+}

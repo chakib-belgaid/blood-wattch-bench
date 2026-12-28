@@ -1,0 +1,38 @@
+test_bad_cache_and_usage (test_e44_agent.Agent.test_bad_cache_and_usage) ... ok
+test_bounded_repairs (test_e44_agent.Agent.test_bounded_repairs) ... ok
+test_disjoint_challenge (test_e44_agent.Agent.test_disjoint_challenge) ... ok
+test_judges (test_e44_agent.Agent.test_judges) ... ok
+test_plan_and_extract (test_e44_agent.Agent.test_plan_and_extract) ... ok
+test_sandbox_controls (test_e44_agent.Agent.test_sandbox_controls) ... ok
+test_bad_windows (test_e44_meter.Intervals.test_bad_windows) ... ok
+test_partial_edges_separate_channels (test_e44_meter.Intervals.test_partial_edges_separate_channels) ... ok
+test_reject_modified_trace (test_e44_meter.Intervals.test_reject_modified_trace) ... ok
+test_ambiguous_never_selected (test_e44_parser.Recover.test_ambiguous_never_selected) ... ok
+test_signature_on_opening_line (test_e44_parser.Recover.test_signature_on_opening_line) ... ok
+test_decision (test_e44_replay.Replay.test_decision) ... ok
+test_recompute_answer_and_time (test_e44_replay.Replay.test_recompute_answer_and_time) ... ok
+test_reject_bad_jobs (test_e44_replay.Replay.test_reject_bad_jobs) ... ok
+test_real_workers_and_fifo (test_e44_runtime.Plan.test_real_workers_and_fifo) ... ok
+test_schedule (test_e44_runtime.Plan.test_schedule) ... ok
+test_all_timeouts_round_trip_and_tamper (test_e44b_replay.Reporting.test_all_timeouts_round_trip_and_tamper) ... ok
+test_coverage (test_e44b_replay.Reporting.test_coverage) ... ok
+test_source_digest_and_wrong_answer (test_e44b_replay.Reporting.test_source_digest_and_wrong_answer) ... ok
+test_strict_paired_rule (test_e44b_replay.Reporting.test_strict_paired_rule) ... ok
+test_all_frozen_replies (test_e44b_source.Source.test_all_frozen_replies) ... ok
+test_preserve_single_word_declarations (test_e44b_source.Source.test_preserve_single_word_declarations) ... ok
+test_regrade_changed_submissions (test_e44b_source.Source.test_regrade_changed_submissions) ... ok
+test_reject_ambiguous_malformed_or_oversize (test_e44b_source.Source.test_reject_ambiguous_malformed_or_oversize) ... ok
+test_signatures_and_common_fences (test_e44b_source.Source.test_signatures_and_common_fences) ... ok
+test_bad_reply (test_e44b_trial.Trial.test_bad_reply) ... ok
+test_frozen_first_reply_stops_the_live_loop (test_e44b_trial.Trial.test_frozen_first_reply_stops_the_live_loop) ... ok
+test_isolated_judging_inside_real_capture (test_e44b_trial.Trial.test_isolated_judging_inside_real_capture) ... ok
+test_launch_boundary (test_e44b_trial.Trial.test_launch_boundary) ... ok
+test_length_empty_timeout_refusal_and_reasoning (test_e44b_trial.Trial.test_length_empty_timeout_refusal_and_reasoning) ... ok
+test_qwen_unchanged (test_e44b_trial.Trial.test_qwen_unchanged) ... ok
+test_repair_clocks_and_integrity (test_e44b_trial.Trial.test_repair_clocks_and_integrity) ... ok
+test_schedule (test_e44b_trial.Trial.test_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 24.932s
+
+OK

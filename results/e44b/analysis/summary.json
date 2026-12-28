@@ -1,0 +1,90 @@
+{
+  "cells_below_minimum": 9,
+  "combined": {
+    "all_s": 11055.650576247,
+    "attempts": 202,
+    "confirmed": 105,
+    "energy_rejections": {
+      "cadence": 6,
+      "sensor link": 11
+    },
+    "energy_windows": 118,
+    "failed_s": 5960.054586458,
+    "first": 99,
+    "outcomes": {
+      "compile": 19,
+      "execution": 11,
+      "format": 1,
+      "generation_timeout": 1,
+      "hidden": 2,
+      "length": 50,
+      "pass": 105,
+      "public": 13
+    },
+    "passes": 105,
+    "trials": 135
+  },
+  "method": "47905123f6188e27d09e4e0ad0e0dc7943e0d5c9e31784e74d6b6a7b88a8063f",
+  "models": {
+    "glimmer": {
+      "all_s": 2895.872050168,
+      "attempts": 46,
+      "confirmed": 44,
+      "energy_rejections": {
+        "cadence": 1,
+        "sensor link": 7
+      },
+      "energy_windows": 37,
+      "failed_s": 244.1214495,
+      "first": 44,
+      "outcomes": {
+        "generation_timeout": 1,
+        "pass": 44,
+        "public": 1
+      },
+      "passes": 44,
+      "trials": 45
+    },
+    "inkling": {
+      "all_s": 6807.581667958,
+      "attempts": 79,
+      "confirmed": 30,
+      "energy_rejections": {
+        "sensor link": 1
+      },
+      "energy_windows": 44,
+      "failed_s": 4777.31551696,
+      "first": 27,
+      "outcomes": {
+        "length": 49,
+        "pass": 30
+      },
+      "passes": 30,
+      "trials": 45
+    },
+    "qwen4": {
+      "all_s": 1352.196858121,
+      "attempts": 77,
+      "confirmed": 31,
+      "energy_rejections": {
+        "cadence": 5,
+        "sensor link": 3
+      },
+      "energy_windows": 37,
+      "failed_s": 938.617619998,
+      "first": 28,
+      "outcomes": {
+        "compile": 19,
+        "execution": 11,
+        "format": 1,
+        "hidden": 2,
+        "length": 1,
+        "pass": 31,
+        "public": 12
+      },
+      "passes": 31,
+      "trials": 45
+    }
+  },
+  "proposal": "stop at case studies"
+}

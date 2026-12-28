@@ -1,0 +1,13 @@
+{
+  "verification/4401-qwen4-backlog-blood.json": "168966d439d150c22468e875af7c4891ee14e2c6f323ce91635ff0d80ec859af",
+  "verification/4401-qwen4-backlog-cpp.json": "c1596984248291a020380b58fe50ee87b0b0d6ae707eaf12755c63760b55d206",
+  "verification/4401-qwen4-backlog-js.json": "f4e11c28bad07767d587356e172ca6e59dfc16468c6d02fde5730cd4aab9fa37",
+  "verification/4401-qwen4-backlog-python.json": "c46669bf65d7baf1985f1ca59a18b6f6c68cc45c75d6f80a757823c6dd292e2c",
+  "verification/4401-qwen4-backlog-rust.json": "8a79808f8a3aa1d8862716eacc0fb195a9710599f08ddea1219afb1ec2a6e84c",
+  "verification/4401-qwen4-retry-js.json": "a91e6a8e7a30e5d65c292c6a196c3f4a279c345030043c3960540e9f032e647b",
+  "verification/4401-qwen4-retry-python.json": "f0059053e68a1478f5e68c8b11a8fa0f1c69720f199b725ccc5dcf0d13773c70",
+  "verification/4401-qwen4-union-cpp.json": "5239edadc03f36adaee47dea897ebbc3c7eabe42820d93245acde086b03a65c4",
+  "verification/4401-qwen4-union-js.json": "b3f810ac646de819553332376118db564210a8a0bdcce289b39a174a43558a1c",
+  "verification/4401-qwen4-union-python.json": "e9bfbe03f4e68242f2f68106482b3afb4c7f434273450fb0e290834c325d9eb1",
+  "verification/4401-qwen4-union-rust.json": "7025ae00c46170da095a75d3856df2e6789e92bb24da531e0300ae16c27fa8fe"
+}

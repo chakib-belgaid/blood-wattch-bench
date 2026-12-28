@@ -1,0 +1,51 @@
+id = "exp44b"
+question = "With the signature kept, how long until a passing reply arrives and until the agent accepts it?"
+decision_rule = "Compare live pass times only for complete matched triples on the same task and language. Require unanimous direction and a median ratio above 1.10. Broader comparison needs at least 2/3 in every cell."
+not_before = 2026-12-27T21:00:00+01:00
+pilot = "7b183a894a1e5e0eae373ca5c3f4762d08ff90b7a857ee802ddb6326f5e22698"
+image = "sha256:c475a378d3a63ee00427c86337801996919f97942f39d58250a932b2858430c7"
+build = "b13368-7b923e60a"
+
+[params]
+min_passes = 2
+gap_ratio = 0.10
+model_order = ["qwen4", "glimmer", "inkling"]
+cooldown_s = 2
+
+[binaries]
+llama-server = "7753b80cb1d28880069e09c339eff2cc03e9329fb00c305c97e7d417dd56bedf"
+wattch-mcp = "fefb2df03660b5b96ba31a92dcbcfdddc0aeb07eb8bfe74b1e5e05f5459f79c2"
+e44-macmon = "454b9de4370d7c3c5744436f0d5bc33d22244612e3e30ac8b0ae28301c37fd00"
+
+[models.qwen4]
+name = "Qwen4-35B-A3B-UD-Q3_K_XL"
+repo = "unsloth/Qwen4-35B-A3B-GGUF"
+revision = "3260a77d6f04ad2a5b227b1915b6a1d148140fad"
+files = [
+    "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+    "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+]
+sha256 = [
+    "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+    "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+]
+reasoning = "off"
+template = {enable_thinking = false, reasoning_effort = "off"}
+
+[models.glimmer]
+name = "Muse-Glimmer-1.5-30B-UD-Q3_K_XL"
+repo = "unsloth/Muse-Glimmer-1.5-30B-GGUF"
+revision = "3fd47b689ebdc2e160b537717cae869a85e1811a"
+files = ["Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf"]
+sha256 = ["8a52c27e22b8b87391d601a379ba122d27dc7e23b97ac7a477e85ea34cf8e5e0"]
+reasoning = "auto"
+template = {reasoning_effort = "low"}
+
+[models.inkling]
+name = "Inkling-2-Mini-UD-Q3_K_XL"
+repo = "unsloth/Inkling-2-Mini-GGUF"
+revision = "8078d149286eec7193795413b9e0643da6d11fa1"
+files = ["Inkling-2-Mini-UD-Q3_K_XL.gguf"]
+sha256 = ["e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639"]
+reasoning = "auto"
+template = {reasoning_effort = "none"}
