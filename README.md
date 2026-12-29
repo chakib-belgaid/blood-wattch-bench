@@ -38,6 +38,10 @@ An Apple M5 served Qwen4, Muse Glimmer 1.5, Inkling 2 Mini and the same Inkling 
 
 Rattle finished both backlog sizes sooner than Blood. The [paired comparisons](results/e44c/analysis/worker-pairs.csv) could not separate Rattle from Rust on any of the six workloads. All 161 accepted functions passed another 1,000 disjoint inputs each. In [17 of 72 groups](results/e44c/REPORT.md) fewer than two of three trials passed. The agent findings apply to these tasks and configurations.
 
+<img src="figures/e44c-workers.svg" width="600" alt="Long backlog and FIFO throughput on Linux. At 32 jobs outstanding the 95th percentile wait rose by 19.2× to 27.3× across the six workers.">
+
+The [trial outcomes](figures/e44c-outcomes.svg), [paired Thinkingless changes](figures/e44c-thinkingless.svg) and [reply-to-verdict waits](figures/e44c-feedback.svg) come from the same recordings. To regenerate all four charts from the tables with Python 3.12, run `python3.12 -B scripts/e44c_figures.py out/figures`.
+
 ## Earlier Mac experiments
 
 The earlier five-language experiments used a different judge and model server build. Their times stay separate from the six-language results above.

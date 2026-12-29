@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 438" style="min-width:0;max-width:660px" role="img" aria-label="Reply to verdict took 0.32 s in Rattle and 2.72 s in Blood. Medians for passes include transport, sandbox setup, builds and tests. Rattle verdict wait 0.32 s. CPython verdict wait 0.32 s. Node.js verdict wait 0.42 s. Rust verdict wait 0.57 s. C++20 verdict wait 1.47 s. Blood verdict wait 2.72 s. CPython passed 28 first try, 29 of 36 final. Node.js passed 28 first try, 29 of 36 final. Rust passed 25 first try, 27 of 36 final. C++20 passed 26 first try, 27 of 36 final. Rattle passed 13 first try, 25 of 36 final. Blood passed 21 first try, 24 of 36 final." font-family="system-ui,sans-serif">
+<rect width="480" height="438" rx="7" fill="var(--page,#faf8f3)"/>
+<text x="12.00" y="23" text-anchor="start" font-size="15" font-weight="650" fill="var(--ink,#29364b)">Reply to verdict took 0.32 s in Rattle and 2.72 s in Blood.</text>
+<text x="12.00" y="42" text-anchor="start" font-size="12" font-weight="400" fill="var(--soft,#586376)">Medians for passes include transport, sandbox setup, builds and tests.</text>
+<text x="12.00" y="68" text-anchor="start" font-size="13" font-weight="650" fill="var(--coral,#b31132)">Median wait from reply to verdict (s · lower is better)</text>
+<text x="88.00" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">0.0</text>
+<line x1="88.00" y1="92" x2="88.00" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="139.33" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">0.5</text>
+<line x1="139.33" y1="92" x2="139.33" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="190.67" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">1.0</text>
+<line x1="190.67" y1="92" x2="190.67" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="242.00" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">1.5</text>
+<line x1="242.00" y1="92" x2="242.00" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="293.33" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">2.0</text>
+<line x1="293.33" y1="92" x2="293.33" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="344.67" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">2.5</text>
+<line x1="344.67" y1="92" x2="344.67" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="396.00" y="86" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">3.0</text>
+<line x1="396.00" y1="92" x2="396.00" y2="220" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="108" text-anchor="start" font-size="12.2" font-weight="650" fill="var(--ink,#29364b)">Rattle</text>
+<rect x="88.00" y="98.00" width="32.93" height="11.50" rx="2.5" fill="var(--coral,#b31132)"/>
+<text x="468.00" y="108" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--coral,#b31132)">0.32 s</text>
+<text x="12.00" y="128" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<rect x="88.00" y="118.00" width="32.98" height="11.50" rx="2.5" fill="var(--soft,#586376)" fill-opacity="0.45"/>
+<text x="468.00" y="128" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">0.32 s</text>
+<text x="12.00" y="148" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<rect x="88.00" y="138.00" width="43.32" height="11.50" rx="2.5" fill="var(--soft,#586376)" fill-opacity="0.45"/>
+<text x="468.00" y="148" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">0.42 s</text>
+<text x="12.00" y="168" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<rect x="88.00" y="158.00" width="58.46" height="11.50" rx="2.5" fill="var(--soft,#586376)" fill-opacity="0.45"/>
+<text x="468.00" y="168" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">0.57 s</text>
+<text x="12.00" y="188" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<rect x="88.00" y="178.00" width="151.18" height="11.50" rx="2.5" fill="var(--soft,#586376)" fill-opacity="0.45"/>
+<text x="468.00" y="188" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">1.47 s</text>
+<text x="12.00" y="208" text-anchor="start" font-size="12.2" font-weight="650" fill="var(--ink,#29364b)">Blood</text>
+<rect x="88.00" y="198.00" width="279.19" height="11.50" rx="2.5" fill="var(--ink,#29364b)"/>
+<text x="468.00" y="208" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--ink,#29364b)">2.72 s</text>
+<line x1="12.00" y1="236" x2="468.00" y2="236" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="258" text-anchor="start" font-size="13" font-weight="650" fill="var(--coral,#b31132)">Confirmed passes out of 36 trials (higher is better)</text>
+<rect x="252.00" y="271.00" width="12.00" height="10.00" rx="2" fill="var(--coral,#b31132)"/>
+<text x="270.00" y="280" text-anchor="start" font-size="11.5" font-weight="400" fill="var(--ink,#29364b)">First try</text>
+<rect x="344.00" y="271.00" width="12.00" height="10.00" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="362.00" y="280" text-anchor="start" font-size="11.5" font-weight="400" fill="var(--ink,#29364b)">Added by retries</text>
+<text x="88.00" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">0</text>
+<line x1="88.00" y1="306" x2="88.00" y2="426" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="165.00" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">9</text>
+<line x1="165.00" y1="306" x2="165.00" y2="426" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="242.00" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">18</text>
+<line x1="242.00" y1="306" x2="242.00" y2="426" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="319.00" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">27</text>
+<line x1="319.00" y1="306" x2="319.00" y2="426" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="396.00" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--soft,#586376)">36</text>
+<line x1="396.00" y1="306" x2="396.00" y2="426" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="322" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<rect x="88.00" y="312.00" width="239.56" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="329.06" y="312.00" width="7.06" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="322" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">28→29/36</text>
+<text x="12.00" y="341" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<rect x="88.00" y="331.00" width="239.56" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="329.06" y="331.00" width="7.06" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="341" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">28→29/36</text>
+<text x="12.00" y="360" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<rect x="88.00" y="350.00" width="213.89" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="303.39" y="350.00" width="15.61" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="360" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">25→27/36</text>
+<text x="12.00" y="379" text-anchor="start" font-size="12.2" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<rect x="88.00" y="369.00" width="222.44" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="311.94" y="369.00" width="7.06" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="379" text-anchor="end" font-size="11.8" font-weight="400" fill="var(--ink,#29364b)">26→27/36</text>
+<text x="12.00" y="398" text-anchor="start" font-size="12.2" font-weight="650" fill="var(--ink,#29364b)">Rattle</text>
+<rect x="88.00" y="388.00" width="111.22" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="200.72" y="388.00" width="101.17" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="398" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--coral,#b31132)">13→25/36</text>
+<text x="12.00" y="417" text-anchor="start" font-size="12.2" font-weight="650" fill="var(--ink,#29364b)">Blood</text>
+<rect x="88.00" y="407.00" width="179.67" height="11.50" rx="2" fill="var(--coral,#b31132)"/>
+<rect x="269.17" y="407.00" width="24.17" height="11.50" rx="2" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.5"/>
+<text x="468.00" y="417" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--ink,#29364b)">21→24/36</text>
+</svg>

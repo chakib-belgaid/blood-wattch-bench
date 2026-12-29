@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 742" style="min-width:0;max-width:660px" role="img" aria-label="161 of 216 trials passed; failures took 55.5% of time. 4 models × 6 languages × 3 tasks × 3 seeds. Higher pass count is better. Glimmer passed 54 of 54, 0.0 of 48.8 min failed. Qwen4 passed 36 of 54, 17.2 of 24.8 min failed. Thinkingless passed 36 of 54, 63.1 of 89.4 min failed. Inkling passed 35 of 54, 66.5 of 101.6 min failed." font-family="system-ui,sans-serif">
+<rect width="460" height="742" rx="7" fill="var(--page,#faf8f3)"/>
+<text x="12.00" y="23" text-anchor="start" font-size="15" font-weight="650" fill="var(--ink,#29364b)">161 of 216 trials passed; failures took 55.5% of time.</text>
+<text x="12.00" y="42" text-anchor="start" font-size="12" font-weight="400" fill="var(--soft,#586376)">4 models × 6 languages × 3 tasks × 3 seeds. Higher pass count is better.</text>
+<circle cx="16.00" cy="62" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="27.00" y="66" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">First try</text>
+<circle cx="114.00" cy="62" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="125.00" y="66" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">After retry</text>
+<line x1="229.00" y1="59" x2="235.00" y2="65" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="229.00" y1="65" x2="235.00" y2="59" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="243.00" y="66" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">No pass</text>
+<text x="158.00" y="92" text-anchor="middle" font-size="12" font-weight="650" fill="var(--soft,#586376)">Queue</text>
+<text x="272.00" y="92" text-anchor="middle" font-size="12" font-weight="650" fill="var(--soft,#586376)">Intervals</text>
+<text x="390.00" y="92" text-anchor="middle" font-size="12" font-weight="650" fill="var(--soft,#586376)">Scheduler</text>
+<line x1="12.00" y1="98" x2="448.00" y2="98" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="115" text-anchor="start" font-size="13.5" font-weight="650" fill="var(--coral,#b31132)">Glimmer</text>
+<text x="448.00" y="115" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--coral,#b31132)">54/54 passed · 0.0/48.8 min failed</text>
+<text x="12.00" y="138" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Blood</text>
+<circle cx="142.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="134" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="12.00" y="159" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rattle</text>
+<circle cx="142.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="155" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="12.00" y="180" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<circle cx="142.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="176" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="12.00" y="201" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<circle cx="142.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="197" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="12.00" y="222" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<circle cx="142.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="218" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<text x="12.00" y="243" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<circle cx="142.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="406.00" cy="239" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="12.00" y1="256" x2="448.00" y2="256" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="273" text-anchor="start" font-size="13.5" font-weight="650" fill="var(--coral,#b31132)">Qwen4</text>
+<text x="448.00" y="273" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--ink,#29364b)">36/54 passed · 17.2/24.8 min failed</text>
+<text x="12.00" y="296" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Blood</text>
+<circle cx="142.00" cy="292" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="292" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="292" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="253.00" y1="289" x2="259.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="253.00" y1="295" x2="259.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="269.00" y1="289" x2="275.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="269.00" y1="295" x2="275.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="285.00" y1="289" x2="291.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="285.00" y1="295" x2="291.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="289" x2="377.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="295" x2="377.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="289" x2="393.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="295" x2="393.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="289" x2="409.00" y2="295" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="295" x2="409.00" y2="289" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="317" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rattle</text>
+<line x1="139.00" y1="310" x2="145.00" y2="316" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="139.00" y1="316" x2="145.00" y2="310" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="158.00" cy="313" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="313" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="313" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="313" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="313" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="310" x2="377.00" y2="316" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="316" x2="377.00" y2="310" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="310" x2="393.00" y2="316" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="316" x2="393.00" y2="310" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="310" x2="409.00" y2="316" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="316" x2="409.00" y2="310" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="338" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<circle cx="142.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="334" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="331" x2="377.00" y2="337" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="337" x2="377.00" y2="331" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="331" x2="393.00" y2="337" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="337" x2="393.00" y2="331" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="331" x2="409.00" y2="337" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="337" x2="409.00" y2="331" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="359" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<circle cx="142.00" cy="355" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="355" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="355" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="355" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="355" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="355" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="352" x2="377.00" y2="358" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="358" x2="377.00" y2="352" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="352" x2="393.00" y2="358" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="358" x2="393.00" y2="352" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="352" x2="409.00" y2="358" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="358" x2="409.00" y2="352" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="380" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<circle cx="142.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="376" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="390.00" cy="376" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="403.00" y1="373" x2="409.00" y2="379" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="379" x2="409.00" y2="373" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="401" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<circle cx="142.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="374.00" cy="397" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="387.00" y1="394" x2="393.00" y2="400" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="400" x2="393.00" y2="394" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="406.00" cy="397" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="12.00" y1="414" x2="448.00" y2="414" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="431" text-anchor="start" font-size="13.5" font-weight="650" fill="var(--coral,#b31132)">Thinkingless</text>
+<text x="448.00" y="431" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--ink,#29364b)">36/54 passed · 63.1/89.4 min failed</text>
+<text x="12.00" y="454" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Blood</text>
+<circle cx="142.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="450" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="447" x2="377.00" y2="453" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="453" x2="377.00" y2="447" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="447" x2="393.00" y2="453" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="453" x2="393.00" y2="447" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="447" x2="409.00" y2="453" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="453" x2="409.00" y2="447" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="475" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rattle</text>
+<circle cx="142.00" cy="471" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="471" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="471" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="471" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="471" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="471" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="468" x2="377.00" y2="474" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="474" x2="377.00" y2="468" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="468" x2="393.00" y2="474" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="474" x2="393.00" y2="468" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="468" x2="409.00" y2="474" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="474" x2="409.00" y2="468" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="496" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<circle cx="142.00" cy="492" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="492" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="492" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="492" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="492" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="492" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="489" x2="377.00" y2="495" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="495" x2="377.00" y2="489" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="489" x2="393.00" y2="495" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="495" x2="393.00" y2="489" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="489" x2="409.00" y2="495" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="495" x2="409.00" y2="489" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="517" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<circle cx="142.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="513" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="510" x2="377.00" y2="516" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="516" x2="377.00" y2="510" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="510" x2="393.00" y2="516" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="516" x2="393.00" y2="510" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="510" x2="409.00" y2="516" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="516" x2="409.00" y2="510" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="538" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<circle cx="142.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="534" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="531" x2="377.00" y2="537" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="537" x2="377.00" y2="531" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="531" x2="393.00" y2="537" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="537" x2="393.00" y2="531" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="531" x2="409.00" y2="537" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="537" x2="409.00" y2="531" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="559" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<circle cx="142.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="555" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="552" x2="377.00" y2="558" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="558" x2="377.00" y2="552" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="552" x2="393.00" y2="558" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="558" x2="393.00" y2="552" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="552" x2="409.00" y2="558" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="558" x2="409.00" y2="552" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="12.00" y1="572" x2="448.00" y2="572" stroke="var(--line,#d6d2cf)" stroke-width="1" stroke-linecap="round"/>
+<text x="12.00" y="589" text-anchor="start" font-size="13.5" font-weight="650" fill="var(--coral,#b31132)">Inkling</text>
+<text x="448.00" y="589" text-anchor="end" font-size="11.8" font-weight="650" fill="var(--ink,#29364b)">35/54 passed · 66.5/101.6 min failed</text>
+<text x="12.00" y="612" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Blood</text>
+<circle cx="142.00" cy="608" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="608" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="608" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="608" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="608" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="608" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="605" x2="377.00" y2="611" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="611" x2="377.00" y2="605" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="605" x2="393.00" y2="611" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="611" x2="393.00" y2="605" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="605" x2="409.00" y2="611" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="611" x2="409.00" y2="605" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="633" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rattle</text>
+<circle cx="142.00" cy="629" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="629" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="629" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="629" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="629" r="3.6" fill="var(--page,#faf8f3)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="285.00" y1="626" x2="291.00" y2="632" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="285.00" y1="632" x2="291.00" y2="626" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="626" x2="377.00" y2="632" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="632" x2="377.00" y2="626" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="626" x2="393.00" y2="632" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="632" x2="393.00" y2="626" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="626" x2="409.00" y2="632" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="632" x2="409.00" y2="626" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="654" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Rust</text>
+<circle cx="142.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="650" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="647" x2="377.00" y2="653" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="653" x2="377.00" y2="647" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="647" x2="393.00" y2="653" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="653" x2="393.00" y2="647" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="647" x2="409.00" y2="653" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="653" x2="409.00" y2="647" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="675" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">C++20</text>
+<circle cx="142.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="671" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="668" x2="377.00" y2="674" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="674" x2="377.00" y2="668" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="668" x2="393.00" y2="674" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="674" x2="393.00" y2="668" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="668" x2="409.00" y2="674" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="674" x2="409.00" y2="668" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="696" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">CPython</text>
+<circle cx="142.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="692" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="689" x2="377.00" y2="695" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="695" x2="377.00" y2="689" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="689" x2="393.00" y2="695" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="695" x2="393.00" y2="689" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="689" x2="409.00" y2="695" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="695" x2="409.00" y2="689" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<text x="12.00" y="717" text-anchor="start" font-size="12" font-weight="400" fill="var(--ink,#29364b)">Node.js</text>
+<circle cx="142.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="158.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="174.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="256.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="272.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<circle cx="288.00" cy="713" r="3.6" fill="var(--coral,#b31132)" stroke="var(--coral,#b31132)" stroke-width="1.7"/>
+<line x1="371.00" y1="710" x2="377.00" y2="716" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="371.00" y1="716" x2="377.00" y2="710" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="710" x2="393.00" y2="716" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="387.00" y1="716" x2="393.00" y2="710" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="710" x2="409.00" y2="716" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="403.00" y1="716" x2="409.00" y2="710" stroke="var(--soft,#586376)" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
