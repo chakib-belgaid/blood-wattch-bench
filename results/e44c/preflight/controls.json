@@ -1,0 +1,624 @@
+{
+  "challenge": {
+    "backlog": {
+      "cases": 1000,
+      "output_sha256": "06c46f3f94c39041632022b1a2da74108f40b6fd261e3ee1db399731c8ed4862"
+    },
+    "retry": {
+      "cases": 1000,
+      "output_sha256": "efd411b5fafdc2d1de8d67fc3c7002c956ae364b7e0bd72e37671c797176f9eb"
+    },
+    "union": {
+      "cases": 1000,
+      "output_sha256": "ae7f582725c4832381611240c0ba080b3f4e3fae12dcdd7d281b546a63392263"
+    }
+  },
+  "checks": [
+    {
+      "expected": "pass",
+      "lang": "blood",
+      "observed": {
+        "build_ns": 2420528143,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 1612206,
+        "sandbox_ns": 2711666042,
+        "source": "priv fn solve(xs: Vec<u64>) -> u64 {\n    let q: u64 = 0\n    let total: u64 = 0\n    let i: u64 = 0\n    while i < xs.len() {\n        q += xs[i]\n        q -= std.num.min(q, xs[i + 1])\n        q = std.num.min(q, 17)\n        total += q\n        i += 2\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "92eb90d4bdd6fd48107b27763f8d28fb3582001066f82cc402b7edccad7c5145",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "priv fn solve(xs: Vec<u64>) -> u64 {\n    let q: u64 = 0\n    let total: u64 = 0\n    let i: u64 = 0\n    while i < xs.len() {\n        q += xs[i]\n        q -= std.num.min(q, xs[i + 1])\n        q = std.num.min(q, 17)\n        total += q\n        i += 2\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "blood",
+      "observed": {
+        "build_ns": 2423084024,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 1661341,
+        "sandbox_ns": 2762308292,
+        "source": "priv fn solve(xs: Vec<u64>) -> u64 {\n    let q: u64 = 0\n    let total: u64 = 0\n    let i: u64 = 0\n    while i < xs.len() {\n        q += xs[i]\n        q -= std.num.min(q, xs[i + 1])\n        q = std.num.min(q, 14)\n        total += q\n        i += 2\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "1e0e17c0b625cc3ebb69d0506856809c2992c6a85b72a155bf52951a42473fa3",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "priv fn solve(xs: Vec<u64>) -> u64 {\n    let q: u64 = 0\n    let total: u64 = 0\n    let i: u64 = 0\n    while i < xs.len() {\n        q += xs[i]\n        q -= std.num.min(q, xs[i + 1])\n        q = std.num.min(q, 14)\n        total += q\n        i += 2\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "compile",
+      "lang": "blood",
+      "observed": {
+        "build_ns": 220679489,
+        "diagnostic": "[load] rejected syntax_error: expected `:`, found `fn` (main.blood) at main.blood:4:5\n --> main.blood:4:5\n  |\n4 | pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError, std.Malformed, std.Overflow } {\n",
+        "feedback": "Build failed: [load] rejected syntax_error: expected `:`, found `fn` (main.blood) at main.blood:4:5\n --> main.blood:4:5\n  |\n4 | pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError, std.Malformed, std.Overflow } {\n",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 0,
+        "sandbox_ns": 516080667,
+        "source": "fn broken(",
+        "stage": "build",
+        "status": 1,
+        "submitted_sha256": "cddbe882db62666fb41c5dd3cb5dd8b9e4e7e7f6fa79dddfea9722d87d723754",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "compile"
+      },
+      "source": "fn broken(",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "rattle",
+      "observed": {
+        "build_ns": 9851833,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 1458588,
+        "sandbox_ns": 316885292,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut q = 0u64;\n    let mut total = 0u64;\n    let mut i = 0usize;\n    while i < xs.len() {\n        q += xs[i];\n        q -= q.min(xs[i + 1]);\n        q = q.min(17);\n        total += q;\n        i += 2;\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "960cd8aaa8fe4ae37e26789264fcaa1776ec3f6503da1f22d3563837643bac52",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut q = 0u64;\n    let mut total = 0u64;\n    let mut i = 0usize;\n    while i < xs.len() {\n        q += xs[i];\n        q -= q.min(xs[i + 1]);\n        q = q.min(17);\n        total += q;\n        i += 2;\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "rattle",
+      "observed": {
+        "build_ns": 9889892,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 1455379,
+        "sandbox_ns": 351431750,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut q = 0u64;\n    let mut total = 0u64;\n    let mut i = 0usize;\n    while i < xs.len() {\n        q += xs[i];\n        q -= q.min(xs[i + 1]);\n        q = q.min(14);\n        total += q;\n        i += 2;\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "bbd25d5948c8e09d29ea9b91c82e77d55ec7b6f79875645773591d6f972c9c3c",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut q = 0u64;\n    let mut total = 0u64;\n    let mut i = 0usize;\n    while i < xs.len() {\n        q += xs[i];\n        q -= q.min(xs[i + 1]);\n        q = q.min(14);\n        total += q;\n        i += 2;\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "compile",
+      "lang": "rattle",
+      "observed": {
+        "build_ns": 3839386,
+        "diagnostic": "error: expected a pattern\n --> main.rt:3:1\n  |\n3 | #[unconfined]\n  | ^\n\nfound 1 error\n",
+        "feedback": "Build failed: error: expected a pattern\n --> main.rt:3:1\n  |\n3 | #[unconfined]\n  | ^\n\nfound 1 error\n",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 0,
+        "sandbox_ns": 321762417,
+        "source": "fn broken(",
+        "stage": "build",
+        "status": 1,
+        "submitted_sha256": "ab0a99e12269803e3f76c8c82e08a9729d6c06845e97372efdfc933911e1af38",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "compile"
+      },
+      "source": "fn broken(",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "rust",
+      "observed": {
+        "build_ns": 265942062,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 2374773,
+        "sandbox_ns": 571705291,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let (mut q,mut total)=(0u64,0u64);\n    for a in xs.chunks_exact(2) {\n        q=(q+a[0]).saturating_sub(a[1]).min(17);\n        total+=q;\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "581faf0597ced4d9887596bfbc6511b17411c5652e6218aaeb56db56a25b2a86",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let (mut q,mut total)=(0u64,0u64);\n    for a in xs.chunks_exact(2) {\n        q=(q+a[0]).saturating_sub(a[1]).min(17);\n        total+=q;\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "rust",
+      "observed": {
+        "build_ns": 267047919,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 2391501,
+        "sandbox_ns": 563380500,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let (mut q,mut total)=(0u64,0u64);\n    for a in xs.chunks_exact(2) {\n        q=(q+a[0]).saturating_sub(a[1]).min(14);\n        total+=q;\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "715507ed0f11abcf974d48261c20b8a32aea7e3d567ffb3ef48774e88afd3cd6",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let (mut q,mut total)=(0u64,0u64);\n    for a in xs.chunks_exact(2) {\n        q=(q+a[0]).saturating_sub(a[1]).min(14);\n        total+=q;\n    }\n    total\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "compile",
+      "lang": "rust",
+      "observed": {
+        "build_ns": 17697422,
+        "diagnostic": "error: this file contains an unclosed delimiter\n  --> main.rs:10:3\n   |\n2  | fn broken(\n   |          - unclosed delimiter\n...\n10 | }\n   |   ^\n\nerror: aborting due to previous error\n\n",
+        "feedback": "Build failed: error: this file contains an unclosed delimiter\n  --> main.rs:10:3\n   |\n2  | fn broken(\n   |          - unclosed delimiter\n...\n10 | }\n   |   ^\n\nerror: aborting due to previous error\n\n",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 0,
+        "sandbox_ns": 331799750,
+        "source": "fn broken(",
+        "stage": "build",
+        "status": 1,
+        "submitted_sha256": "3a51102f0bd36d6c9d9427ff55536bcd1283817995387ee8366e55065ef81178",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "compile"
+      },
+      "source": "fn broken(",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "cpp",
+      "observed": {
+        "build_ns": 1167474883,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 10182120,
+        "sandbox_ns": 1484224584,
+        "source": "uint64_t solve(const vector<uint64_t>& xs) {\n    uint64_t q=0, total=0;\n    for (size_t i=0;i<xs.size();i+=2) {\n        q+=xs[i];\n        q=min<uint64_t>(17,q-min(q,xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "c8c20ce4c44adb52cd820d492f8ea4bc12088c5406c0cc263ad2b82ae2b999d8",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "uint64_t solve(const vector<uint64_t>& xs) {\n    uint64_t q=0, total=0;\n    for (size_t i=0;i<xs.size();i+=2) {\n        q+=xs[i];\n        q=min<uint64_t>(17,q-min(q,xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "cpp",
+      "observed": {
+        "build_ns": 1167697237,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 9907742,
+        "sandbox_ns": 1485975541,
+        "source": "uint64_t solve(const vector<uint64_t>& xs) {\n    uint64_t q=0, total=0;\n    for (size_t i=0;i<xs.size();i+=2) {\n        q+=xs[i];\n        q=min<uint64_t>(14,q-min(q,xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "d12f5911adc5a7328f1819b17ba39ada1eac77b34e59f63e3417a23285c43016",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "uint64_t solve(const vector<uint64_t>& xs) {\n    uint64_t q=0, total=0;\n    for (size_t i=0;i<xs.size();i+=2) {\n        q+=xs[i];\n        q=min<uint64_t>(14,q-min(q,xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "compile",
+      "lang": "cpp",
+      "observed": {
+        "build_ns": 1118273454,
+        "diagnostic": "main.cpp:3:1: error: \u2018fn\u2019 does not name a type\n    3 | fn broken(\n      | ^~\n",
+        "feedback": "Build failed: main.cpp:3:1: error: \u2018fn\u2019 does not name a type\n    3 | fn broken(\n      | ^~\n",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 0,
+        "sandbox_ns": 1488056625,
+        "source": "fn broken(",
+        "stage": "build",
+        "status": 1,
+        "submitted_sha256": "8753a301066c03c11b0e496328e8d06e83dea457c43d7d852aabd9c32cad2788",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "compile"
+      },
+      "source": "fn broken(",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "python",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 9219677,
+        "sandbox_ns": 332143292,
+        "source": "def solve(xs):\n    q = total = 0\n    for i in range(0,len(xs),2):\n        q = min(17,max(0,q+xs[i]-xs[i+1]))\n        total += q\n    return total",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "66ab805de2d6745ffc797f77130cf21ceb103b66307da254ff40cf5b945b68ca",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "def solve(xs):\n    q = total = 0\n    for i in range(0,len(xs),2):\n        q = min(17,max(0,q+xs[i]-xs[i+1]))\n        total += q\n    return total",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "python",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 9670135,
+        "sandbox_ns": 345377875,
+        "source": "def solve(xs):\n    q = total = 0\n    for i in range(0,len(xs),2):\n        q = min(14,max(0,q+xs[i]-xs[i+1]))\n        total += q\n    return total",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "31a5bd6be59c07abe7ef06e529d7262303701a43a7b582c2851baec73b236deb",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "def solve(xs):\n    q = total = 0\n    for i in range(0,len(xs),2):\n        q = min(14,max(0,q+xs[i]-xs[i+1]))\n        total += q\n    return total",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "js",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n26\n34\n18\n0\n816\n49\n0\n0\n4\n0\n24\n0\n17\n0\n11\n29\n0\n24\n6\n47\n21\n0\n17\n35\n17\n0\n4\n65\n58\n58\n21\n12\n0\n20\n111\n27\n32\n76\n30\n91\n115\n58\n159\n142\n94\n132\n116\n79\n85\n126\n80\n127\n145\n100\n64\n138\n52\n155\n147\n116\n157\n79\n64\n156\n148\n141\n136\n76\n100\n74\n148\n169\n214\n127\n142\n105\n181\n102\n102\n145\n156\n213\n181\n133\n193\n175\n116\n177\n32\n174\n162\n197\n203\n238\n155\n231\n197\n202\n210\n250\n184\n262\n156\n193\n242\n221\n196\n105\n255\n258\n249\n199\n287\n191\n202\n284\n278\n219\n339\n209\n249\n154\n248\n272\n240\n255\n274\n358\n282\n316\n309\n155\n248\n310\n299\n221\n357\n293\n308\n231\n363\n301\n281\n302\n293\n332\n280\n271\n403\n275\n318\n346\n170\n392\n331\n454\n285\n398\n402\n379\n347\n287\n252\n284\n282\n193\n236\n276\n340\n388\n250\n382\n321\n293\n363\n432\n289\n277\n369\n414\n277\n401\n412\n467\n327\n342\n414\n416\n377\n395\n475\n417\n368\n502\n447\n548\n414\n455\n",
+        "run_ns": 115770708,
+        "sandbox_ns": 425207250,
+        "source": "function solve(xs) {\n    let q=0, total=0;\n    for(let i=0; i<xs.length; i+=2) {\n        q=Math.min(17,Math.max(0,q+xs[i]-xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "da7bc2756dee919b17aaeff4f94fae86f5423c3512fea7e137adf8ac7adbfa04",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "function solve(xs) {\n    let q=0, total=0;\n    for(let i=0; i<xs.length; i+=2) {\n        q=Math.min(17,Math.max(0,q+xs[i]-xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "public",
+      "lang": "js",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "Public test [25, 10, 0, 4] expected 26. Check your function and return type.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n2\n24\n28\n14\n0\n672\n42\n0\n0\n4\n0\n21\n0\n14\n0\n11\n23\n0\n18\n6\n38\n15\n0\n14\n31\n14\n0\n4\n53\n50\n52\n18\n12\n0\n14\n93\n24\n29\n64\n28\n67\n94\n49\n129\n118\n70\n103\n95\n64\n71\n102\n68\n100\n114\n85\n55\n111\n48\n131\n120\n94\n126\n67\n55\n129\n124\n117\n110\n64\n82\n59\n121\n142\n172\n103\n118\n92\n148\n84\n85\n121\n129\n167\n145\n111\n163\n149\n99\n151\n29\n135\n132\n167\n170\n193\n131\n192\n164\n163\n165\n204\n152\n217\n134\n154\n197\n181\n168\n90\n208\n212\n198\n168\n227\n157\n157\n233\n224\n189\n279\n172\n207\n126\n208\n231\n203\n216\n235\n295\n234\n263\n248\n138\n204\n258\n242\n188\n298\n245\n251\n194\n293\n253\n231\n249\n242\n280\n229\n223\n319\n229\n264\n289\n149\n320\n274\n373\n228\n317\n324\n307\n296\n236\n213\n237\n237\n158\n196\n236\n275\n316\n213\n313\n262\n243\n311\n348\n238\n232\n307\n336\n233\n330\n347\n378\n273\n278\n336\n340\n315\n317\n388\n337\n307\n410\n371\n443\n347\n373\n",
+        "run_ns": 116192214,
+        "sandbox_ns": 430808041,
+        "source": "function solve(xs) {\n    let q=0, total=0;\n    for(let i=0; i<xs.length; i+=2) {\n        q=Math.min(14,Math.max(0,q+xs[i]-xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "a28fb12686e011a2a5c72d9edd848ece5fd9146d57239b48c488c07bed1b172e",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "public"
+      },
+      "source": "function solve(xs) {\n    let q=0, total=0;\n    for(let i=0; i<xs.length; i+=2) {\n        q=Math.min(14,Math.max(0,q+xs[i]-xs[i+1]));\n        total+=q;\n    }\n    return total;\n}",
+      "task": "backlog"
+    },
+    {
+      "expected": "execution",
+      "lang": "python",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "The program failed at runtime or exceeded the time/output budget.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 4002172469,
+        "sandbox_ns": 4279309958,
+        "source": "def solve(xs):\n    while True: pass",
+        "stage": "run",
+        "status": "timeout",
+        "submitted_sha256": "0916fa7255209120b96c1ea39fc87b1ff909ca03c3961eb1a074fcff361d41a1",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "execution"
+      },
+      "source": "def solve(xs):\n    while True: pass",
+      "task": "backlog"
+    },
+    {
+      "expected": "execution",
+      "lang": "js",
+      "observed": {
+        "build_ns": 0,
+        "feedback": "The program failed at runtime or exceeded the time/output budget.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "run_ns": 65330850,
+        "sandbox_ns": 373771208,
+        "source": "function solve(xs) { throw new Error(); }",
+        "stage": "run",
+        "status": 1,
+        "submitted_sha256": "2bb54314cf6db4dcc6c4e5f0119b07c3a73c11c6807fc6dacd1612a44f12b649",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "execution"
+      },
+      "source": "function solve(xs) { throw new Error(); }",
+      "task": "backlog"
+    },
+    {
+      "expected": "pass",
+      "lang": "rattle",
+      "observed": {
+        "build_ns": 10043911,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n3\n7\n4\n0\n200\n48\n100\n187\n25\n44\n73\n91\n100\n90\n63\n179\n86\n98\n148\n144\n110\n169\n141\n183\n182\n189\n103\n154\n169\n167\n180\n110\n166\n192\n150\n146\n162\n185\n189\n184\n186\n193\n154\n184\n197\n191\n192\n190\n183\n170\n193\n193\n175\n182\n183\n182\n190\n187\n186\n182\n159\n192\n191\n177\n167\n199\n188\n163\n190\n194\n193\n190\n191\n188\n197\n191\n182\n185\n199\n176\n188\n195\n194\n189\n199\n192\n184\n197\n186\n194\n197\n192\n186\n191\n184\n200\n187\n173\n197\n196\n196\n192\n193\n198\n191\n191\n190\n183\n198\n196\n184\n199\n196\n195\n199\n195\n195\n193\n190\n193\n196\n193\n196\n193\n195\n193\n199\n194\n197\n197\n191\n196\n200\n198\n188\n194\n196\n193\n183\n197\n200\n198\n200\n193\n194\n198\n195\n198\n196\n198\n199\n198\n198\n195\n200\n189\n193\n189\n199\n193\n194\n195\n198\n197\n198\n197\n198\n197\n197\n199\n198\n198\n198\n194\n198\n196\n197\n197\n199\n196\n196\n198\n193\n198\n196\n200\n197\n197\n194\n193\n197\n197\n196\n197\n196\n198\n195\n197\n200\n",
+        "run_ns": 1468800,
+        "sandbox_ns": 327725167,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut seen = [false; 200];\n    let mut i = 0usize;\n    let mut total = 0u64;\n    while i < xs.len() {\n        let mut t = xs[i] as usize;\n        while t < xs[i + 1] as usize {\n            if !seen[t] {\n                total += 1;\n                seen[t] = true;\n            }\n            t += 1;\n        }\n        i += 2;\n    }\n    total\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "1467968237573b523d5dd1df155af3af0da8582be54e5b4501e0df3a8f936391",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let mut seen = [false; 200];\n    let mut i = 0usize;\n    let mut total = 0u64;\n    while i < xs.len() {\n        let mut t = xs[i] as usize;\n        while t < xs[i + 1] as usize {\n            if !seen[t] {\n                total += 1;\n                seen[t] = true;\n            }\n            t += 1;\n        }\n        i += 2;\n    }\n    total\n}",
+      "task": "union"
+    },
+    {
+      "expected": "pass",
+      "lang": "rattle",
+      "observed": {
+        "build_ns": 10176782,
+        "feedback": "All tests passed.",
+        "isolation": {
+          "capabilities": 0,
+          "gid": 65534,
+          "network": [
+            "lo"
+          ],
+          "nnp": true,
+          "root": "ro",
+          "uid": 65534
+        },
+        "output": "0\n1\n7\n38\n263816\n61544\n32\n151\n13\n17\n29\n7\n65\n62\n13\n81\n97\n153\n98\n138\n235\n113\n109\n274\n375\n268\n323\n241\n367\n478\n472\n518\n601\n841\n691\n702\n844\n734\n753\n824\n1061\n840\n871\n797\n1793\n1181\n1135\n1352\n1877\n1752\n1897\n2108\n1982\n1657\n2260\n2156\n3294\n2779\n2541\n2074\n4568\n3741\n2535\n3006\n3538\n2780\n4059\n3468\n5285\n5961\n3280\n5841\n5360\n6027\n5797\n4992\n6248\n6179\n6139\n6643\n7886\n7716\n9077\n6397\n7812\n10752\n9730\n6969\n11724\n8289\n11569\n11828\n10040\n11103\n13413\n14506\n15135\n10228\n14625\n11341\n15712\n15137\n15625\n18783\n11164\n14122\n16825\n17754\n19042\n16215\n19671\n20060\n19931\n23169\n19379\n20507\n16241\n22800\n20345\n25952\n27619\n19071\n18947\n19429\n23497\n26357\n31285\n29640\n27665\n25339\n26777\n33255\n38311\n36381\n38580\n26546\n29791\n34723\n28214\n33888\n43137\n35953\n48248\n39278\n42981\n31204\n45321\n40032\n44976\n44651\n53111\n46515\n40695\n48954\n37869\n48189\n51910\n58824\n60505\n52297\n67884\n60149\n64503\n46288\n75876\n47518\n72196\n69061\n56264\n66425\n70035\n66708\n62710\n66435\n72278\n65953\n77097\n72242\n76605\n82871\n72046\n83909\n86531\n70014\n76644\n73110\n90590\n102560\n117605\n94060\n98756\n98016\n95205\n76236\n113025\n89536\n113149\n108749\n110101\n91829\n",
+        "run_ns": 3420583,
+        "sandbox_ns": 337402583,
+        "source": "fn solve(xs: &[u64]) -> u64 {\n    let n = xs.len() / 2;\n    let mut ready = [0u64; 48];\n    let mut fails = [0u64; 48];\n    let mut delay = [1u64; 48];\n    for i in 0..n {\n        ready[i] = xs[i * 2];\n        fails[i] = xs[i * 2 + 1];\n    }\n    let mut score = 0u64;\n    let mut clock = 0u64;\n    let mut done = 0usize;\n    while done < n {\n        let mut best = 0usize;\n        for i in 1..n {\n            if ready[i] < ready[best] { best = i; }\n        }\n        clock = clock.max(ready[best]) + 1;\n        if fails[best] == 0 {\n            ready[best] = 1000000;\n            done += 1;\n            score += (best as u64 + 1) * clock;\n        } else {\n            fails[best] -= 1;\n            ready[best] = clock + delay[best];\n            delay[best] *= 2;\n        }\n    }\n    score\n}",
+        "stage": "output",
+        "status": 0,
+        "submitted_sha256": "a19ac44b3673a6b8cdf5359388407af7aca974ea19acee18b6cae3c8a3eaf665",
+        "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+        "verdict": "pass"
+      },
+      "source": "fn solve(xs: &[u64]) -> u64 {\n    let n = xs.len() / 2;\n    let mut ready = [0u64; 48];\n    let mut fails = [0u64; 48];\n    let mut delay = [1u64; 48];\n    for i in 0..n {\n        ready[i] = xs[i * 2];\n        fails[i] = xs[i * 2 + 1];\n    }\n    let mut score = 0u64;\n    let mut clock = 0u64;\n    let mut done = 0usize;\n    while done < n {\n        let mut best = 0usize;\n        for i in 1..n {\n            if ready[i] < ready[best] { best = i; }\n        }\n        clock = clock.max(ready[best]) + 1;\n        if fails[best] == 0 {\n            ready[best] = 1000000;\n            done += 1;\n            score += (best as u64 + 1) * clock;\n        } else {\n            fails[best] -= 1;\n            ready[best] = clock + delay[best];\n            delay[best] *= 2;\n        }\n    }\n    score\n}",
+      "task": "retry"
+    }
+  ],
+  "probe": {
+    "capabilities": 0,
+    "gid": 65534,
+    "network": [
+      "lo"
+    ],
+    "nnp": true,
+    "root": "ro",
+    "uid": 65534
+  },
+  "syntax_card": {
+    "build_ns": 9991567,
+    "isolation": {
+      "capabilities": 0,
+      "gid": 65534,
+      "network": [
+        "lo"
+      ],
+      "nnp": true,
+      "root": "ro",
+      "uid": 65534
+    },
+    "output": "0\n12\n34\n",
+    "run_ns": 1370666,
+    "stage": "output",
+    "status": 0
+  },
+  "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a"
+}

@@ -1,0 +1,51 @@
+// The same warm worker protocol as the five E44 programs.
+// Native Rattle. Compile with --unproved -O3. These are functional tests.
+use std::io::{self, Write};
+
+fn step(x: u32) -> u32 {
+    x.wrapping_mul(1664525).wrapping_add(1013904223)
+}
+
+fn backlog(mut x: u32, n: u32) -> u64 {
+    let mut q = 0i32;
+    let mut total = 0u64;
+    for _ in 0..n {
+        x = step(x);
+        q = (q + (x >> 28) as i32 - 7 - ((x >> 20) & 1) as i32).clamp(0, 127);
+        total += q as u64;
+    }
+    total
+}
+
+fn bins(mut x: u32, n: u32) -> u64 {
+    let mut hits = [0u64; 256];
+    for _ in 0..n {
+        x = step(x);
+        hits[(x >> 24) as usize] += 1;
+    }
+    let mut total = 0u64;
+    for &count in &hits {
+        total += count * count;
+    }
+    total
+}
+
+#[unconfined]
+fn main() {
+    let mut out = io::stdout().lock();
+    for line in io::stdin().lines() {
+        let line = line.unwrap();
+        let mut words = line.split_whitespace();
+        let id = words.next().unwrap();
+        let kind = words.next().unwrap();
+        let seed: u32 = words.next().unwrap().parse().unwrap();
+        let n: u32 = words.next().unwrap().parse().unwrap();
+        let value = if kind == "bins" {
+            bins(seed, n)
+        } else {
+            backlog(seed, n)
+        };
+        writeln!(out, "{id} {value}").unwrap();
+        out.flush().unwrap();
+    }
+}

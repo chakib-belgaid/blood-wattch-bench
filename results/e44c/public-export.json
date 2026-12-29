@@ -1,0 +1,739 @@
+{
+  "files": {
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "2357ff44254d612361187a7561b86f796e796a6119fdcc3eb80f71e01f7a6319"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "f748b46444dfe959cbbe18951a4b15f73829389b8cad6cc391670c2f00488f1a"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "5b0a4d2e8684f0c48f275a89263662abf50890880ba630d062b0ca252dd6bbf6"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "c24eb7b0aaefe76c28ce8df4a2cbad6568473099cb9e8e6dd3f0d7c7157d4c72"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "e9d852bae53d484d150eb8682030bd8c984a091cc4237fbcf7cb575114dff25f"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "c4f9111f2d7b05508f9eac1efc25187e66bd9905bd2907f91a2da253e132f355"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "b4b948f832884e769635871db3dd350e79d17d132ceede6ea2d6c0a73013de7a"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "71f5fd8b290567ce08f671336c26e2e58abfc20c4b9e11721d99333ee65f3f21"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "a94e799102fb2e9479dc7c1f0abae82a0ebfbb3a4cffc22930f9134b89d65a93"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "11e346ef75082db2d699c93429c9835e8406bdbfe03302b1bc5d8911a2d9b64c"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "977dbeedda8acb780088595e7d97e58a0294fb019515984407fa21b02aad0039"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-retry-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "82d4f09c3d38e2e4211672f3803a3375fc131fe2aab7d42674d853bf1950d7a1"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "ecd2fa016d51c3f6aefaaf4e122ba7d9f4ced6ebc5afc49f270d7f16c624e22f"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "4b17591efe4a1ad357c0d2c2102601633d9d85069e02464bee6b11f361baf6d3"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "aea9cedd229a82722c6be7729b7c3572d0292fc6951a47f1c3fc5c8646a458eb"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "f3ca0964bd90cbdb484904649497cf4ec7eca6fccd7bd26f8f6a56a89662d85b"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "12a4194bae7d2651f5c076c40105072d6dc4606264b0dab08013cda5cf6512e4"
+    },
+    "4401-glimmer/agent/cells/4401-glimmer-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "d959707be00478eb08ee3d7607aa83f32e178ef078b71d90fa3c631b1e8748b8"
+    },
+    "4401-glimmer/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "44a53b4c8d73826d4a4a387b5f40eeb6cfd7aeaf14ab6c82ed2df327933aa27f"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-blood.json": {
+      "fields_removed": 2,
+      "original_sha256": "95d8faf5b9eed73020d56e6d8e7c1a02bb4e409617bca599ccdf6beb28d18519"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "28254607d5da64c17ba19ea198182a8ae418cdf1884ac658491af74527d3e957"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "cfbcd6a6934fd0b563f78eb9d44115f9718321be0da59a5413c4e2292ab050bb"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "43b6ce93853a94d932696799d791ad7b18ddabe659f1de482b4d54eec4774fc8"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "9b9cff592fab35f6e36a3d0113909e540940ece12478dc4718865c1800489f0b"
+    },
+    "4401-inkling/agent/cells/4401-inkling-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "77be6e0be510ba0a8f1e4dc438c736d48bd1aa1d92d76e18cf36725a2b0b7d0f"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "2d0d2ca9adf6f4ad73b3e2240e44fb6e9e0a31746e146d1a0f9710369b5ac866"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "0012eaebfeba1e8243aabc5ceedb5d21e22aee7e664c6efb4380a4f1857aecce"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "f29809984952ce44f94a325fc5d1ebee3a12342f55feb95e6d031bc3c07d85f8"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "40ff71e52c5ac6580ad3fe92579045c76a0b0fa55dc3ca60c992fb06f281089e"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "610781f857312870a754e828f957a1471b8c10cb6a74f82e2b91b08ce9e85d48"
+    },
+    "4401-inkling/agent/cells/4401-inkling-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "34f5f214e4716e7a940949e516c847c4d812136bcc0cc41aa664ff28fc0051a0"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "55e6e8b14f26cc193d45171be938e0ca9f6e3c88833eccf37af506759546702d"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "1ceac38aaeea33a210565dd841ffeae86fddfc4d53da4643ca7b7400d75e050a"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "d0a2bcaa2e25a963525a9fb9ccc36151931541daeea30ce6792b1a322dcb5789"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "79d13f71245cfd11eb151c37f852b9d574ef5420478f2937c71d01cdb7e7d673"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "1a81909682438ccd5aaaa23ca41bf9422d4fab7c3a1a3dd000e9a8ac894fbdbd"
+    },
+    "4401-inkling/agent/cells/4401-inkling-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "cf85e04a84c22d0af1886463de9abdfa8147ed38845fee5e36169073f03cf491"
+    },
+    "4401-inkling/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "28e4c13dbf64fb6a08ebeafc6de3288cc98fbf258dc987361a6acc2c1a445c59"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "0f369f6dc508935b8c6b21ee4c0a874ce1cb954b78458c7d941f52683ecca77a"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "60209802756bf8f3ea07a1cc3ca5b6c17a684219b465f4bcb836791f2dfcf6b9"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "7b721af276c4e29a4412efc949487e0a2f1c2d4e2e7392995eccab04686ca1d2"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "738b77d476a7aa8a2b58171c6a2f956e76c0caab0c616d856731c490946b6273"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "8d4478fdfcac8d1ccec5401acca8786ae2e1d24eb43467e47dff4010b0df33e5"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-backlog-rust.json": {
+      "fields_removed": 2,
+      "original_sha256": "f06529c142066aefa487df622ca21642f8ea83b9eb0db6381d5fa0648d0b5d76"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "efd8d998c839057317715fd614a868b4546e01ee1aeadb0f11da832c2558cdf8"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "f576720841e14191b5b4d9252f7af20119e95345326c285942727201ee4696d2"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "124423bbb3bdff2f9a1183d302f0891aa61fca6aa5462c79282acfcdca8fc47d"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "d04c83755d3dd1a82bf3e8685c6f36041a959e0b9fd2a3cf68a76aee40421829"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "e88fb6da2dc433dfe7b9a5803f70c0eac8fa97bcec0d5434c31040126bda6428"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "5f65b06d1e921a94ffd30a775906d362b25092460642a07930a6f1e7cc5a49f2"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "12f4fca27a4027e03ad2994dae0a3c3b8002e9be6e168a7b1e6b66b4e194c1f8"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "d3d5ffcf365d130e0b1e6be85a32f66ab7b651899a97ce05eb47f3cc0ec6e438"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "1d5d0f24ce3134ee8f3074cded5233c4d782e3cb2fd673c2a0c9232b32c370fa"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "ccf5419c3c6c3ec47c6ee8293054373ce40ebbb28a4914464701a12ec69a3a9b"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "34166a877b583e8a54b3989eb20abb72ac03fa683f5c7536a1221df6347a3991"
+    },
+    "4401-thinkingless/agent/cells/4401-thinkingless-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "fa0b8902b950824f2444f88bfe049358d32706d423b91103e1feb03c3b918c38"
+    },
+    "4401-thinkingless/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "b483004389e68ffd00c573d910236a8ce2484c71afdb54e28f9a657ce1fe656c"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "cfa1397cba9d770d60871616fb9ee73c2907e35022e5edfc75b81937780ea908"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "a65f6580b6abb6827c7e069fc98dea0a6ae767a7e2f11bb7dd29338dd02e838e"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "9454384fd9cffc26457a6c62e5450362fac42692c85aca53fe6730d8e0a1f1e4"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "a86d8f820a51d88ed3084b9628830349091b6547f89dc44e76cfe85a0400d6cb"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "04297237c523df1c2d5dcc6cc6979dc7a67732d70b6c4675a5969b8131d0c715"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "45ee25e06af135d13ac4768ff211029925ca48396cea99e649a36cb4fc08ec97"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "1680cc43e3ed8d7292deed549d2caa59e255ea4cc024fd7557bfd953105d2b89"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "795c7b14f51e1e03d5b81cd2f86eff286bee42ebbcd6757881cc1dd2aa2d5dbe"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "0db75a84f33e67d455789eacb77d95ce301ebd319db417eb2efd5362e9796cd1"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "065a21f97a6ff2373f10aa56503a768f1fc0e54015d39e3268039cfb643ec754"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "d3254da2741fab6caf51c6cd16ef1398d806f6f34791047be21da5624d45544c"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-retry-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "f7cbf33ccb754ace18f16292913c837c90cfdb3cee852ca607cd10894e13acc9"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "cfce2e97358ba9e98163bd12c754807d02aad0c1e163b53d0658cd62523c1c76"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "3d6baace08da9da1eead96343f8425ef3657df004e420783a8c3f540d5c2f8a0"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "6316e67568c8cc855f8dc86c9ef5f158d0058caf984aaf12255ae373b0ab2f76"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "826bb8e97405bb4d537373c008d75fa7ba56b71c4b2d8ef1cc4bee92af964d96"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "23c2d0f6cb9ac305a33ed8b6beb5315d6f02c4d83610e3efc6cb91f2fb3ae9be"
+    },
+    "4402-glimmer/agent/cells/4402-glimmer-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "73aa070d228a95d3ef1fc4c9bfcaecea3bbcf45d3f6182370e7d3725f1b3aa13"
+    },
+    "4402-glimmer/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "657fca2ca1cbced9fe42ada6423f08825009c63cac32d97b118c084dfd2ff732"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "2bd700d2dd6771ed7bdcf0aba73b199974f40d66aa7733fc9f0ed0e12cdf78f6"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "18a2d945d4c294a9c836834b8b30b18ce5673f8b2c9802192c4bd89ef3870f11"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "06e18c6265ea487cea418b35d5387a633319032dcf818aa742623112eac12d9f"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "688795f620891ac2e86395ae43448b7d04c04484bf4cf37ac011378ec9d8444e"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "c15756174968cb8b6683dea41454433de0e1225cfc6abc2ec10fb2aff1c693c8"
+    },
+    "4402-inkling/agent/cells/4402-inkling-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "6251f363f1ed85790946196ce0f306fdde88cdba2776478a58bb9649618dff0b"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "0ed3631f814b718c152db2fed149e3c223b7b13651197f6b5f11a1b30784a107"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "4a17b96ccf004c1e5a8aee09efeb04a4ca322e56d023e60d53adc9ed11a4aace"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "369a8f28ac24b15d2ee76b27124f9df34a3e8a3e9d78d72173e8eb014da1b598"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "a45c38853bff958592de313e1f2dac2ada425d64879b88622bbe55bba1cfcf7f"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "f8bd90a414ab8eedae83b6ae238889c13ec33d5c9b9f26dd4cf650d689a62e6f"
+    },
+    "4402-inkling/agent/cells/4402-inkling-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "b92038ee66bb1a8e3893dee89942f00d50d4697ff758fc1e95c8286799f84913"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-blood.json": {
+      "fields_removed": 2,
+      "original_sha256": "ae97710064dfa628f61abd838195ddec7b9e7c901401f9daf5e8bb6c8db61d51"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "3b22a336b56db6dbe16605834f0365454af4e7f1d7a483bfc0784665481b08e8"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "b3c5bf93f96a0767e9e863f7d5e073fe2b4af6bf356c0ffc1ce612cd4aa1dab0"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "4303046badab6f3613f0440d5f28c0018a087ec88b9a9dc065ca22666fc55878"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "e1b9138b26eae70c0aa838fcaef5223fdd609b1e562a87d012445a955224c19b"
+    },
+    "4402-inkling/agent/cells/4402-inkling-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "68fd9b98691b34fe21b72e6f63c0d5c24fe8f450ba892a0b8d9424085bb471ee"
+    },
+    "4402-inkling/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "7c69a551a41e7ef00a2de7e3a441c80a3a36b1aa1a1728e3a29b0d312965994d"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "cf726595ae0bf69ae25a41dd4652d9dfccb897310bffd2f47ac219d04774a9ac"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "241190e993901c406ef0a6d16ae1edf90de64f4865da7b5e987f3179554adbf8"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "1cd381492146536eb4e496242e8c1a544074fde6dfe564914f2b00032909ea45"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "d2065d0a1b91b6508fee24236192b046c85a99ef05110bc36124f80b837368ba"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "bd4b914f7f1c2d5a2703841c506039df67bf1f9f2cd31110325ef350b937cf91"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "9b36069ca2040ec8db770b4c9360d26028ea544b970fcdb0cdefc57800028eb6"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "7270423efffc90713bcbea8ee3bbfc1679dd48deeb7b20bf1ae43c77a5dbacce"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "556c2811e3175db15ca588cb1ba552bcfe1bb92b077156e2825fa9eb3789299e"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "c8889e30bb7d89b225fdccdb31d6a9371a70467e79fe4eb8c672469b5f8470d7"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "9d75fe738862089cc797a0feef5a9e8b4922c52e0cec87f246f98601ddd5654c"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "ef4d4386f552786a07e814ef8242e8c08b04a6eb337a3d13236f9a66cf7c3b53"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "44a37c45e399182852a4e8fb96974f5108155953cdb83f22cb9c6d373db5f162"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "ead0561959b9470c539052eb5f3cc08841adb2fefa520ebc487e38a1b772b5e0"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "e36b05d9a3af68333523621286a1f4004baf14f13c4b0220daf14b0762be3614"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "2f7341ed7ba509a9def6f329062225ab63230e6f5f5a540a1bca262572156be2"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "6bc09863425cb8ade1a6d7191925ec173894feb076e8b687d0d4d626d56c2fec"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "c6f398ef8921f4147d215db79f6a793244e081b281d9fed7f4928fc9feb49890"
+    },
+    "4402-thinkingless/agent/cells/4402-thinkingless-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "d3b58af620027b111f7a7203cba9a45da1f2c1b184c67b2192e2d6e409f82754"
+    },
+    "4402-thinkingless/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "18d8a7661d5c7265f0abed054fdd94e24b9404a33cf7af7d55aab59f7706ea18"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "8b3cb412c116e44e482f052a744988a4610d128005fcc17e16d8c559d6ebc198"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "4048930a68b67899853a3e6c1e3ff95c8de3b84103a139596aef6e2f343b4e4f"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "03d8872cb2cb2508774f97e550d5f2bbc95e36ab013965df3deabcb972cef58c"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "44786b13071af2ec6530375c0f7c05b32974b4b2eb552def9a1649e0f9d90f69"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "d4b36e47e572a821653b743cdb6d5b4b98d403217cf019b9e87b945b83e03122"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "061aa52eed7850a4a4be8805bbbd7ac5bc2119dab740c09e063bcafe07911346"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "8b8f79ac45a9575aa4d2361970ec533951fc061fff2ca38ac3e65f15eabe0366"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "b52c5ab782a3bae6149ee8c0493e735a8ed1d7931b552dca67d0a6315528071c"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "156d59ec770df7a54457fc3834d558faabc7d91498827b73ec5bdc0ab6fd1d73"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "8368c0bc77ed8a66a6fc3cbd202ba08769b33d9a3f09251da79313963f9b265b"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "0d772ea87ba2f5d5c6eb77e85e5830d1d60a6c456e7727eba2ddfb6c22b42fe7"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-retry-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "ef54e9910b105584e29dae8f37060869e057f29fafe196b0c65c93967b69c22f"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "7041381da68c54aeaa62df2140967d5c43fd199fff752895addd3d17047b0745"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "731f18595732a2b8a41c1acb681fe1930f3458207590d6db4630851b462f1cab"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "a13461ca051ec794c29f541bc41c9426381d35a04e991600ffebfd606bdd9806"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "52850663d19be0b6e186820ee25fabc47ae6ee6c8fa2ba48d3194f2d164b77d2"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "350e071b79c718ec84be88dbce196499dfaa92fa6e30dfa4d24a9a2f96f512cc"
+    },
+    "4403-glimmer/agent/cells/4403-glimmer-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "f14d330de81e7f862988ba7d4f1a3b3452e9f10ba16c6d6165cb0377f83a9f60"
+    },
+    "4403-glimmer/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "91441fb50e2b2aed195d556b975f8ea19173190d7c75621e692637f39a5eb91b"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "b4f4c03894bfadffb5491ae44a5677bccc84c4b7190860e9a6e3fc479799c91c"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "2a7953d67b7ea0290ecc3227cb16d1273a95f6c37eaeb087d14a1943454c8318"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "80b3e8b49f6c0aca93134238e921c11a151070f584fc6f9aec7e8c3ae16c11e4"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "0e4c3af0959d55fc07b71eab504105604a9611bc7bd51d3ffa7161947051db0c"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "5916e55009b9e28395f16bd83725e8794467c93d88df6c66bc0d4ee11a465663"
+    },
+    "4403-inkling/agent/cells/4403-inkling-backlog-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "c77057579880e8d034f22d111266223c00382c7308e85f8d91f39f1fc0057c5a"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "fbd5c9a55cb232325507d00a41c8e7bf52b115f3e2dd1e7e19a4316e29290564"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "ba8e4c9156f8bd8502e06818361d9a5cdc99c91d4d4c2631a7c0dbd0887d50c0"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "08f36e02b83a56a86c7f409277674a23133472ad34dfb457d755741fb1c008ac"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "6610b20bc3ae991239796cf5e5e636e04ffd6e3b0d5aa07d5ca6b6872f8aa63a"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "3a608d4d637df336b9a07a5f3e842f3a24142cddfd2c42bd845fbe65db08f481"
+    },
+    "4403-inkling/agent/cells/4403-inkling-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "0ea017923e3dac2350cc442f59c23ef7d8b0b892483d25bf5fa6e1898cadc29e"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "0b76b682e8e611c5ccce621d14fb3c7d1e7c8565723438c83d6eac6e7c4307b9"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "85be6a4b16725e61cf771f248f247a41efba84a38e625623d47da13a5af37fd9"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "8afb26d26e5df4f41c0c717bf79f6b83d80d5bc5bfe6d19a694f29b950c10f36"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "38bb6d33ca0d8578e1e33e3d2f335557c971e136ea1a58d6c252515261b134aa"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "a6a09853d09352046cdfbd3196fcacd7f3b5460e329736b6fd6e7bbfc73db0f2"
+    },
+    "4403-inkling/agent/cells/4403-inkling-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "81e6366689db54d04df243f3f59dbb9689c441e17f198edf622feee897a26f56"
+    },
+    "4403-inkling/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "5e72bb070296106a15d2957b2bcc3b6dd174331e135e5c65c9c0cf16d9fe03b7"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "da89b79a6af4768ccc62ed5c2e7dca176aec10fe03b6575d796a1c694f9aa133"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "2a78778a536c4b1551570174d27c2ba94d1212588d196de6d189f76ece6f5acd"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "0167c231cd8a073680ab938a758983b9c28afbc06b83167611e944e417409474"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "e7c57b845badb4de21b1222e6081a7c36263fbe06291c95c12fc19393106b1a7"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-rattle.json": {
+      "fields_removed": 1,
+      "original_sha256": "10d39ba42b6911ff55490047b852cc11cdcbf0745902c075a3ab89e0526b1dd6"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-backlog-rust.json": {
+      "fields_removed": 2,
+      "original_sha256": "9b178c7ded910f877f3effb76bdd6fe5b358a2900039afd9e2c42764259dfb05"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-blood.json": {
+      "fields_removed": 3,
+      "original_sha256": "7d493ef67562730fddc1da60326ed985d2aa927ce3d3714e9b05f37fa3cea0d7"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-cpp.json": {
+      "fields_removed": 3,
+      "original_sha256": "333df38816d6293dbddf2b708afd06cde6d18ba6197f5a3294d8ca8b602b6eb6"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-js.json": {
+      "fields_removed": 3,
+      "original_sha256": "ad05162f081be95eaaaed73b7f69b713654372306936c01d66c562ff5506bbdd"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-python.json": {
+      "fields_removed": 3,
+      "original_sha256": "701171aedce9f4cd771b3299d003d5a5ed8d6bb45b6173f09b725665810d93e9"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-rattle.json": {
+      "fields_removed": 3,
+      "original_sha256": "cd84bae4a9132a62f3e5a467534d3f66d256109ac358396e3a9bdb1b432d71ae"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-retry-rust.json": {
+      "fields_removed": 3,
+      "original_sha256": "b4d3f7ccaff119a2bbf6bb187303cbdc6c16f2942541651b7a55788122aa5a64"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-blood.json": {
+      "fields_removed": 1,
+      "original_sha256": "39b83b7e3cf74109b8668e6def706a64fe5fc3b40cb976ae1496b4626e0c2b71"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-cpp.json": {
+      "fields_removed": 1,
+      "original_sha256": "b9ebd154beed40611076102656562953eb671fbb12691905947b6492cd4de703"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-js.json": {
+      "fields_removed": 1,
+      "original_sha256": "585f18ee46fbed776338295e59fecc6f058e806b67994e06b49fa9503ef65901"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-python.json": {
+      "fields_removed": 1,
+      "original_sha256": "ae245b8f44b3c68ea4e27b30022dbb85938f421d240155c5b1e715a5aa57fcde"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-rattle.json": {
+      "fields_removed": 2,
+      "original_sha256": "537983808492474802abc79fb24f238bf1735188a17f02e01abd054b4a4511a4"
+    },
+    "4403-thinkingless/agent/cells/4403-thinkingless-union-rust.json": {
+      "fields_removed": 1,
+      "original_sha256": "7031242a2f73ee56e50997700a6eea027e6f483d5bf4b90a7191ecb46620097c"
+    },
+    "4403-thinkingless/agent/warm.json": {
+      "fields_removed": 2,
+      "original_sha256": "4c06835e327ec8c584ff19f302f5dd68503abcfca8c38df9aa6b944887c8c24f"
+    },
+    "preflight/model-controls.json": {
+      "fields_removed": 9,
+      "original_sha256": "2110978d3f30f2b4b2cdefced957014057e883969086239eb9bc2e7894903b52"
+    }
+  },
+  "method_inputs": {
+    "changed": {
+      "experiments/exp44c.md": {
+        "original_sha256": "fed6992e85f2b365ed69325da247a7c11fc71b058189d6d015875f101ca98db9",
+        "public_sha256": "e093b82286a07a1039988dcc3828de9513727c2eff3db51b6af12f59d5ee2af0",
+        "reason": "Rewritten for readers without the private notebook."
+      },
+      "results/e44c/preflight/model-controls.json": {
+        "original_sha256": "2110978d3f30f2b4b2cdefced957014057e883969086239eb9bc2e7894903b52",
+        "public_sha256": "ad15ffb97316a01caa08f5bfdcadfab61717ee9106917760cb84ca70db25e8d6",
+        "reason": "Reasoning text omitted, as in the archives."
+      },
+      "results/e44c/preflight/target.json": {
+        "original_sha256": "06b8096b2677920bb7a5830a65d2e00c558762d65fd9abe2b20cc4112b47bb9f",
+        "public_sha256": "ce8365c7eb0e127f6c20860b5620ac47b5e0598f29d8f0e63ff2dae33a272801",
+        "reason": "Replaced the Linux boot ID with its SHA-256 digest."
+      },
+      "tools/e44c/judge.py": {
+        "original_sha256": "debc7586d932240b9340f2269ea67997c32f80cc5c90f59c74204d0a81a5550e",
+        "public_sha256": "0649257660daba644eec8c43b4b4673fe2b858c0642def98060182a08cb191e7",
+        "reason": "Replaced the local SSH destination with a reserved placeholder."
+      }
+    },
+    "withheld": {
+      "image/rootfs/usr/local/bin/wattch-lab": {
+        "original_sha256": "fbc973e2b1a84a4e31e6324516337e744a1bd601700a881945f6b0321fedf949",
+        "reason": "Runner of the private lab repository."
+      },
+      "scripts/check-run.py": {
+        "original_sha256": "b71fc4cf01072c3e99c49b5c8587be5f7ba576435f6ebbbd33dacb6b8c10c02b",
+        "reason": "Run checker of the private lab repository."
+      }
+    }
+  },
+  "omitted": "choices[0].message.reasoning_content",
+  "receipts": {
+    "results/e44c/preflight/worker-run.json": {
+      "original_sha256": "811cb62da7c0ab45046d86108394e279248bff37b7ed8967b768719cc6b6a4b7",
+      "public_sha256": "d5b6bdec2e665a23cc492459a0bdf0fdbdb1bc435326e03332549472f7ac2efa",
+      "reason": "Replaced the Linux boot ID with the same digest as the target record."
+    },
+    "results/e44c/preflight/workers-validated.json": {
+      "original_sha256": "76fb810d69fd119af9d330f0e49562ae87b8485e3094ebd34679fe700de438f9",
+      "public_sha256": "bfdef701ba1e7d8728ae2b9042aa8602ef0cca5fe1d57f1147a8fa5f05504c43",
+      "reason": "Updated the digest of the exported worker run record."
+    }
+  }
+}

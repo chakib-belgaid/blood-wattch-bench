@@ -1,0 +1,15 @@
+question = "Does the hand-written Rattle worker finish the same checked work sooner than Blood on the Intel testbed?"
+decision_rule = "For like work, all three pairs agree and the median slower/faster ratio exceeds 1.10. Reject an affected comparison on any output or integrity error."
+command = ["python3", "-B", "run.py"]
+repeats = 1
+timeout_seconds = 1800
+cooldown_seconds = 30
+
+[params]
+seeds = [4401, 4402, 4403]
+broker_cpu = 0
+worker_cpu = 2
+gap_ratio = 0.10
+cases = ["backlog", "bins", "queue1", "queue32", "long-backlog", "long-bins"]
+languages = ["blood", "rattle", "rust", "cpp", "python", "js"]
+trials = 102

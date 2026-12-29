@@ -1,0 +1,1018 @@
+{
+  "glimmer": {
+    "reply": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "SECOND",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1798501828,
+      "id": "chatcmpl-BKxI31c98IKq4Oou5fgFGAVPJg0iN5XT",
+      "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+      "object": "chat.completion",
+      "system_fingerprint": "b13721-9835ebd03",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 6160.246,
+        "predicted_n": 52,
+        "predicted_per_second": 8.2788901612046,
+        "predicted_per_token_ms": 120.78913725490196,
+        "prompt_ms": 2323.248,
+        "prompt_n": 177,
+        "prompt_per_second": 76.18644242887542,
+        "prompt_per_token_ms": 13.125694915254238
+      },
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 177,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 229
+      }
+    },
+    "request": {
+      "cache_prompt": false,
+      "chat_template_kwargs": {
+        "reasoning_effort": "low"
+      },
+      "max_tokens": 1536,
+      "messages": [
+        {
+          "content": "Reply with the word FIRST.",
+          "role": "user"
+        },
+        {
+          "content": "FIRST",
+          "role": "assistant"
+        },
+        {
+          "content": "Now reply with exactly the word SECOND.",
+          "role": "user"
+        }
+      ],
+      "min_p": 0.0,
+      "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0,
+      "seed": 102,
+      "stream": false,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "server": {
+      "adapters": [],
+      "build": "b13721-9835ebd03",
+      "command": [
+        "llama-server",
+        "-m",
+        "Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf",
+        "--alias",
+        "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "auto",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "engine": {
+        "archive_sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b",
+        "build": "b13721-9835ebd03",
+        "release": "https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz",
+        "server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f"
+      },
+      "model": {
+        "files": [
+          "Muse-Glimmer-1.5-30B-UD-Q3_K_XL.gguf"
+        ],
+        "name": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+        "reasoning": "auto",
+        "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "revision": "3fd47b689ebdc2e160b537717cae869a85e1811a",
+        "sha256": [
+          "8a52c27e22b8b87391d601a379ba122d27dc7e23b97ac7a477e85ea34cf8e5e0"
+        ],
+        "template": {
+          "reasoning_effort": "low"
+        }
+      },
+      "slots": 1,
+      "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a"
+    },
+    "warm": [
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501816,
+          "id": "chatcmpl-kREMfql0uP7DtOioklLUnsQUgsbh6Mfl",
+          "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 2166.982,
+            "predicted_n": 19,
+            "predicted_per_second": 8.306483394878223,
+            "predicted_per_token_ms": 120.38788888888888,
+            "prompt_ms": 1789.396,
+            "prompt_n": 160,
+            "prompt_per_second": 89.41564639688477,
+            "prompt_per_token_ms": 11.183724999999999
+          },
+          "usage": {
+            "completion_tokens": 19,
+            "prompt_tokens": 160,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 179
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "low"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 100,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      },
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501820,
+          "id": "chatcmpl-iQ7JmNR11HN6JpbslYBkZLV7ttKGIJsm",
+          "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 2179.768,
+            "predicted_n": 19,
+            "predicted_per_second": 8.257759541382386,
+            "predicted_per_token_ms": 121.09822222222222,
+            "prompt_ms": 1733.338,
+            "prompt_n": 160,
+            "prompt_per_second": 92.30744378765135,
+            "prompt_per_token_ms": 10.8333625
+          },
+          "usage": {
+            "completion_tokens": 19,
+            "prompt_tokens": 160,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 179
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "low"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Muse-Glimmer-1.5-30B-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 101,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      }
+    ]
+  },
+  "inkling": {
+    "reply": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "SECOND",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1798501843,
+      "id": "chatcmpl-SDxJSLKhLZgyUv5zCqnR3E2DYzfgIkvP",
+      "model": "Inkling-2-Mini-UD-Q3_K_XL",
+      "object": "chat.completion",
+      "system_fingerprint": "b13721-9835ebd03",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1672.868,
+        "predicted_n": 41,
+        "predicted_per_second": 23.91103183275668,
+        "predicted_per_token_ms": 41.8217,
+        "prompt_ms": 609.046,
+        "prompt_n": 36,
+        "prompt_per_second": 59.10883578580271,
+        "prompt_per_token_ms": 16.917944444444444
+      },
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 36,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 77
+      }
+    },
+    "request": {
+      "cache_prompt": false,
+      "chat_template_kwargs": {
+        "reasoning_effort": "none"
+      },
+      "max_tokens": 1536,
+      "messages": [
+        {
+          "content": "Reply with the word FIRST.",
+          "role": "user"
+        },
+        {
+          "content": "FIRST",
+          "role": "assistant"
+        },
+        {
+          "content": "Now reply with exactly the word SECOND.",
+          "role": "user"
+        }
+      ],
+      "min_p": 0.0,
+      "model": "Inkling-2-Mini-UD-Q3_K_XL",
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0,
+      "seed": 102,
+      "stream": false,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "server": {
+      "adapters": [],
+      "build": "b13721-9835ebd03",
+      "command": [
+        "llama-server",
+        "-m",
+        "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+        "--alias",
+        "Inkling-2-Mini-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "auto",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "engine": {
+        "archive_sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b",
+        "build": "b13721-9835ebd03",
+        "release": "https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz",
+        "server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f"
+      },
+      "model": {
+        "files": [
+          "Inkling-2-Mini-UD-Q3_K_XL.gguf"
+        ],
+        "name": "Inkling-2-Mini-UD-Q3_K_XL",
+        "reasoning": "auto",
+        "repo": "unsloth/Inkling-2-Mini-GGUF",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "sha256": [
+          "e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639"
+        ],
+        "template": {
+          "reasoning_effort": "none"
+        }
+      },
+      "slots": 1,
+      "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a"
+    },
+    "warm": [
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501838,
+          "id": "chatcmpl-0yCU9MRSN7ihoA5GchStCy9iEi3gzqwE",
+          "model": "Inkling-2-Mini-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 1642.63,
+            "predicted_n": 41,
+            "predicted_per_second": 24.351192904062383,
+            "predicted_per_token_ms": 41.06575,
+            "prompt_ms": 419.519,
+            "prompt_n": 20,
+            "prompt_per_second": 47.673645293776914,
+            "prompt_per_token_ms": 20.97595
+          },
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 20,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 61
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "none"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Inkling-2-Mini-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 100,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      },
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501840,
+          "id": "chatcmpl-WV0byetoQ8fMsUPwkT1rrQKIGKjRmCOr",
+          "model": "Inkling-2-Mini-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 1525.459,
+            "predicted_n": 37,
+            "predicted_per_second": 23.5994543281727,
+            "predicted_per_token_ms": 42.37386111111111,
+            "prompt_ms": 361.523,
+            "prompt_n": 20,
+            "prompt_per_second": 55.32151481371862,
+            "prompt_per_token_ms": 18.076150000000002
+          },
+          "usage": {
+            "completion_tokens": 37,
+            "prompt_tokens": 20,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 57
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "none"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Inkling-2-Mini-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 101,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      }
+    ]
+  },
+  "qwen4": {
+    "reply": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "SECOND",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1798501805,
+      "id": "chatcmpl-VIRm5WfzMtAQW5SQCBJ2LOE1E0yYHW3y",
+      "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+      "object": "chat.completion",
+      "system_fingerprint": "b13721-9835ebd03",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 34.173,
+        "predicted_n": 2,
+        "predicted_per_second": 29.262868346355308,
+        "predicted_per_token_ms": 34.173,
+        "prompt_ms": 383.352,
+        "prompt_n": 50,
+        "prompt_per_second": 130.42843131117095,
+        "prompt_per_token_ms": 7.667039999999999
+      },
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 52
+      }
+    },
+    "request": {
+      "cache_prompt": false,
+      "chat_template_kwargs": {
+        "enable_thinking": false,
+        "reasoning_effort": "off"
+      },
+      "max_tokens": 1536,
+      "messages": [
+        {
+          "content": "Reply with the word FIRST.",
+          "role": "user"
+        },
+        {
+          "content": "FIRST",
+          "role": "assistant"
+        },
+        {
+          "content": "Now reply with exactly the word SECOND.",
+          "role": "user"
+        }
+      ],
+      "min_p": 0.0,
+      "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0,
+      "seed": 102,
+      "stream": false,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "server": {
+      "adapters": [],
+      "build": "b13721-9835ebd03",
+      "command": [
+        "llama-server",
+        "-m",
+        "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+        "--alias",
+        "Qwen4-35B-A3B-UD-Q3_K_XL",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "off",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0"
+      ],
+      "ctx": 8192,
+      "engine": {
+        "archive_sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b",
+        "build": "b13721-9835ebd03",
+        "release": "https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz",
+        "server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f"
+      },
+      "model": {
+        "files": [
+          "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+          "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf"
+        ],
+        "name": "Qwen4-35B-A3B-UD-Q3_K_XL",
+        "reasoning": "off",
+        "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+        "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+        "sha256": [
+          "8f74f0d5a9dda914c5dc2046249002d529cdbb84155559514921779d68b61810",
+          "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+        ],
+        "template": {
+          "enable_thinking": false,
+          "reasoning_effort": "off"
+        }
+      },
+      "slots": 1,
+      "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a"
+    },
+    "warm": [
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501804,
+          "id": "chatcmpl-wI2lJFrr9KUperAg9RyKIoVx6urVT6E2",
+          "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 38.167,
+            "predicted_n": 2,
+            "predicted_per_second": 26.20064453585558,
+            "predicted_per_token_ms": 38.167,
+            "prompt_ms": 307.806,
+            "prompt_n": 30,
+            "prompt_per_second": 97.46398705678251,
+            "prompt_per_token_ms": 10.2602
+          },
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 30,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 32
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "enable_thinking": false,
+            "reasoning_effort": "off"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 100,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      },
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501804,
+          "id": "chatcmpl-uc1RbLhEORXhamOgw5vw1pphAOmuT7Y4",
+          "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 36.247,
+            "predicted_n": 2,
+            "predicted_per_second": 27.588490081937817,
+            "predicted_per_token_ms": 36.247,
+            "prompt_ms": 245.126,
+            "prompt_n": 30,
+            "prompt_per_second": 122.38603820076206,
+            "prompt_per_token_ms": 8.170866666666667
+          },
+          "usage": {
+            "completion_tokens": 2,
+            "prompt_tokens": 30,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 32
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "enable_thinking": false,
+            "reasoning_effort": "off"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Qwen4-35B-A3B-UD-Q3_K_XL",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 101,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      }
+    ]
+  },
+  "thinkingless": {
+    "reply": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "SECOND",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1798501855,
+      "id": "chatcmpl-9GkpVdHS9XIQS87vbkbq4NtaGOtnHec4",
+      "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+      "object": "chat.completion",
+      "system_fingerprint": "b13721-9835ebd03",
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1937.155,
+        "predicted_n": 47,
+        "predicted_per_second": 23.746163833043823,
+        "predicted_per_token_ms": 42.112065217391304,
+        "prompt_ms": 607.696,
+        "prompt_n": 36,
+        "prompt_per_second": 59.24014638898396,
+        "prompt_per_token_ms": 16.880444444444446
+      },
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 36,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 83
+      }
+    },
+    "request": {
+      "cache_prompt": false,
+      "chat_template_kwargs": {
+        "reasoning_effort": "none"
+      },
+      "max_tokens": 1536,
+      "messages": [
+        {
+          "content": "Reply with the word FIRST.",
+          "role": "user"
+        },
+        {
+          "content": "FIRST",
+          "role": "assistant"
+        },
+        {
+          "content": "Now reply with exactly the word SECOND.",
+          "role": "user"
+        }
+      ],
+      "min_p": 0.0,
+      "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0,
+      "seed": 102,
+      "stream": false,
+      "temperature": 0.7,
+      "top_k": 20,
+      "top_p": 0.8
+    },
+    "server": {
+      "adapters": [
+        {
+          "file": "thinkingless_lora.gguf",
+          "id": 0,
+          "scale": 1.0,
+          "sha256": "4f5fe0c24f1f129ad275f05c7601a97b4de94b2ec438ca53905d6e5d0134778c"
+        }
+      ],
+      "build": "b13721-9835ebd03",
+      "command": [
+        "llama-server",
+        "-m",
+        "Inkling-2-Mini-UD-Q3_K_XL.gguf",
+        "--alias",
+        "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<loopback-port>",
+        "-np",
+        "1",
+        "-c",
+        "8192",
+        "-ngl",
+        "all",
+        "--fit",
+        "off",
+        "--jinja",
+        "--reasoning",
+        "auto",
+        "--reasoning-format",
+        "deepseek",
+        "--no-webui",
+        "--cors-origins",
+        "localhost",
+        "--no-cache-prompt",
+        "--cache-ram",
+        "0",
+        "--lora",
+        "thinkingless_lora.gguf"
+      ],
+      "ctx": 8192,
+      "engine": {
+        "archive_sha256": "0eda63d9a9d1753cde83c7441f32f4dab3d63b7834a1c58cfa5655a7eebfeb3b",
+        "build": "b13721-9835ebd03",
+        "release": "https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz",
+        "server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f"
+      },
+      "model": {
+        "adapter": {
+          "base": "inkling",
+          "file": "adapters/thinkingless_lora.gguf",
+          "name": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+          "repo": "Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+          "revision": "aa4c6548d0b6da0ad8a0d250276aebd72308116c",
+          "scale": 1.0,
+          "sha256": "4f5fe0c24f1f129ad275f05c7601a97b4de94b2ec438ca53905d6e5d0134778c"
+        },
+        "files": [
+          "Inkling-2-Mini-UD-Q3_K_XL.gguf"
+        ],
+        "name": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+        "reasoning": "auto",
+        "repo": "unsloth/Inkling-2-Mini-GGUF",
+        "revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "sha256": [
+          "e2d03e8c92ac21cff0e3309b95f40dfd27d1825184f0d2bc09db249797273639"
+        ],
+        "template": {
+          "reasoning_effort": "none"
+        }
+      },
+      "slots": 1,
+      "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a"
+    },
+    "warm": [
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501850,
+          "id": "chatcmpl-5O7NVDScXTuucmWMtCqFGWArDKC8E3C9",
+          "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 1647.335,
+            "predicted_n": 41,
+            "predicted_per_second": 24.281642774541908,
+            "predicted_per_token_ms": 41.183375,
+            "prompt_ms": 388.247,
+            "prompt_n": 20,
+            "prompt_per_second": 51.5135983021118,
+            "prompt_per_token_ms": 19.41235
+          },
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 20,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 61
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "none"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 100,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      },
+      {
+        "reply": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "READY",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1798501852,
+          "id": "chatcmpl-3ZB58S2aq0hIqfDj1YD06t6VdWVO2ayG",
+          "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+          "object": "chat.completion",
+          "system_fingerprint": "b13721-9835ebd03",
+          "timings": {
+            "cache_n": 0,
+            "predicted_ms": 1693.392,
+            "predicted_n": 41,
+            "predicted_per_second": 23.621228870810775,
+            "predicted_per_token_ms": 42.3348,
+            "prompt_ms": 363.871,
+            "prompt_n": 20,
+            "prompt_per_second": 54.96453413434981,
+            "prompt_per_token_ms": 18.19355
+          },
+          "usage": {
+            "completion_tokens": 41,
+            "prompt_tokens": 20,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "total_tokens": 61
+          }
+        },
+        "request": {
+          "cache_prompt": false,
+          "chat_template_kwargs": {
+            "reasoning_effort": "none"
+          },
+          "max_tokens": 1536,
+          "messages": [
+            {
+              "content": "Reply with exactly the word READY.",
+              "role": "user"
+            }
+          ],
+          "min_p": 0.0,
+          "model": "Inkling-2-Mini-UD-Q3_K_XL-Thinkingless",
+          "presence_penalty": 1.5,
+          "repeat_penalty": 1.0,
+          "seed": 101,
+          "stream": false,
+          "temperature": 0.7,
+          "top_k": 20,
+          "top_p": 0.8
+        }
+      }
+    ]
+  }
+}

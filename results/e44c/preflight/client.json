@@ -1,0 +1,31 @@
+{
+  "binaries": {
+    "e44-macmon": "454b9de4370d7c3c5744436f0d5bc33d22244612e3e30ac8b0ae28301c37fd00",
+    "llama-server": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f",
+    "wattch-mcp": "fefb2df03660b5b96ba31a92dcbcfdddc0aeb07eb8bfe74b1e5e05f5459f79c2"
+  },
+  "chip": "Apple M5",
+  "libraries": {
+    "libggml-base.1.3.0.dylib": "d3f4f828c01e4b52dd7a77240f6e265fd1e6fdba8de5f885f44cb38e7e527a88",
+    "libggml-blas.1.3.0.dylib": "9efcc513016dfb65996c12e273a3b1b601b1de63d9bfe42f882c24a605efbeca",
+    "libggml-cpu.1.3.0.dylib": "d47f960dcf52635e2c2b6a91143f9d46cbcae0c99777056c56ee7eb46e1de5e6",
+    "libggml-metal.1.3.0.dylib": "42fcf8d0f3c82bf5e674cb5a53facc1367e62720d39df7c472012bdacbda2cd2",
+    "libggml-rpc.1.3.0.dylib": "36e2ea47816ee35d75dd6c0b0833f9cfac814a4570c9876ff4bef3140a744a0e",
+    "libggml.1.3.0.dylib": "d6761ed15d56591962c45b2f09e62d6dc0dad1529d9f7edbc634ab5665279c21",
+    "libllama-batched-bench-impl.dylib": "bfec2aa9f559399b7dbdbd37286b4e9bdac6364978a8a89e39a803e850694fb5",
+    "libllama-bench-impl.dylib": "5556ba3e6079b593fca1055676a6d70952da3163a31431f1f3e329b4fbc11031",
+    "libllama-cli-impl.dylib": "e41a7c949369b54b89d204b7b272cc4668e518209a39857d163acdc6fb9d26ef",
+    "libllama-common.1.2.0.dylib": "cbd23031e75d98e4eafd5538532b975d13885e97f92ba4459e3c51e0ac6c94c0",
+    "libllama-completion-impl.dylib": "b8ef52d2b67dc6a2779da5eaa2a154d29f776ebd78cdfaf813f6b05e0fb9497d",
+    "libllama-fit-params-impl.dylib": "f82fe45b3b4f427b12523772a224ae62a9a87172fff8838ff08f8f70d3d84d9b",
+    "libllama-perplexity-impl.dylib": "2252f0ef0c2aed87fc2e291ccf967944474719f158e4ca799aae39befb3f0be4",
+    "libllama-quantize-impl.dylib": "62aa892996990ca6442391f06c0422d919a82d44ad5b1f7a949d62f2aa9576de",
+    "libllama-server-impl.dylib": "8fba2859261f60c4d387db6ed60fdac3efac0d44628b955370704164dee0aec6",
+    "libllama.1.2.0.dylib": "dc85bc4192c27bdb7db7a30a2a4cb2a878aef9b596b86b7d5e024aed15c71e71",
+    "libmtmd.1.2.0.dylib": "ffc9d33970d56423ccf99f55fa7fd79e678b1e7d7761159d4fec3d9eb1769a6c"
+  },
+  "macmon": "9e55b6ca4d2c14ded8df460216fd2c94150b61cf3054de4c23b093175d6819c7",
+  "memory_bytes": 34359738368,
+  "os": "27.3.1",
+  "python": "3.12.16"
+}

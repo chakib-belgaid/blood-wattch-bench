@@ -13,6 +13,7 @@ from retries import retry_report
 SCRIPTS = Path(__file__).resolve().parent
 RESULTS = SCRIPTS.parent / "results/e44"
 FOLLOWUP = RESULTS.parent / "e44b"
+SIX = RESULTS.parent / "e44c"
 
 
 def run(name, *args):
@@ -58,6 +59,28 @@ def corrected(out):
     )
 
 
+def six_languages(out):
+    out.mkdir()
+    sp.run(
+        [
+            sys.executable,
+            "-B",
+            "-m",
+            "tools.six_languages",
+            out.resolve() / "analysis",
+        ],
+        cwd=SCRIPTS.parent,
+        check=True,
+        stdout=sp.DEVNULL,
+    )
+    compare(out, "analysis", SIX)
+    summary = json.loads((out / "analysis/summary.json").read_bytes())
+    print(
+        f"Six languages: {summary['trials']} trials, {summary['attempts']} attempts, "
+        f"{summary['confirmed']} accepted submissions independently confirmed."
+    )
+
+
 def main(out):
     out.mkdir(parents=True)
     data = out / "data"
@@ -81,6 +104,7 @@ def main(out):
     if times.read_bytes() != (RESULTS / times.name).read_bytes():
         raise ValueError("agent timing supplement differs")
     corrected(out / "e44b")
+    six_languages(out / "e44c")
     print("All measured and diagnostic reports match byte for byte.")
 
 

@@ -1,0 +1,96 @@
+{
+  "index": {
+    "experiment": "44c-blood-rattle",
+    "experiment_hash": "66e795381961c9d7",
+    "finished": "2026-12-29T00:56:18+00:00",
+    "params": {
+      "broker_cpu": 0,
+      "cases": [
+        "backlog",
+        "bins",
+        "queue1",
+        "queue32",
+        "long-backlog",
+        "long-bins"
+      ],
+      "gap_ratio": 0.1,
+      "languages": [
+        "blood",
+        "rattle",
+        "rust",
+        "cpp",
+        "python",
+        "js"
+      ],
+      "seeds": [
+        4401,
+        4402,
+        4403
+      ],
+      "trials": 102,
+      "worker_cpu": 2
+    },
+    "repeats": [
+      {
+        "repeat": 1,
+        "returncode": 0,
+        "temp_c_end": 35.0,
+        "wall_s": 233.990264347
+      }
+    ],
+    "run_id": "20261229-005223-44c-blood-rattle",
+    "spec": {
+      "command": [
+        "python3",
+        "-B",
+        "run.py"
+      ],
+      "cooldown_seconds": 30,
+      "decision_rule": "For like work, all three pairs agree and the median slower/faster ratio exceeds 1.10. Reject an affected comparison on any output or integrity error.",
+      "params": {
+        "broker_cpu": 0,
+        "cases": [
+          "backlog",
+          "bins",
+          "queue1",
+          "queue32",
+          "long-backlog",
+          "long-bins"
+        ],
+        "gap_ratio": 0.1,
+        "languages": [
+          "blood",
+          "rattle",
+          "rust",
+          "cpp",
+          "python",
+          "js"
+        ],
+        "seeds": [
+          4401,
+          4402,
+          4403
+        ],
+        "trials": 102,
+        "worker_cpu": 2
+      },
+      "question": "Does the hand-written Rattle worker finish the same checked work sooner than Blood on the Intel testbed?",
+      "repeats": 1,
+      "timeout_seconds": 1800
+    },
+    "started": "2026-12-29T00:52:23+00:00",
+    "system": {
+      "boot_id": "sha256:f4524df260a5928ce3aefa0e94309e877876635934858d2499ffc346b92f1a64",
+      "cpu_model": "11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz",
+      "kernel": "7.0.0-44-generic"
+    }
+  },
+  "index_sha256": "1f1935952eff93428f23ed69f2791fed76f9eaf0ac59bea5426088f4bc78ce5c",
+  "summary": {
+    "manifest_sha256": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+    "mismatches": [],
+    "trials": 102
+  },
+  "validation": "VALID  20261229-005223-44c-blood-rattle\n  - end temps 35-35 C\n  - wall 234s\n  - code: 44c-blood-rattle (hash 66e795381961c9d7)\n  - knobs: governor=powersave epp=balance_performance no_turbo=0 smt=1 kernel=7.0.0-44-generic\n  - params: {\"seeds\": [4401, 4402, 4403], \"broker_cpu\": 0, \"worker_cpu\": 2, \"gap_ratio\": 0.1, \"cases\": [\"backlog\", \"bins\", \"queue1\", \"queue32\", \"long-backlog\", \"long-bins\"], \"languages\": [\"blood\", \"rattle\", \"rust\", \"cpp\", \"python\", \"js\"], \"trials\": 102}\n",
+  "worker_sha256": "73da9d6895ad465dcb87b5e9304f71d07deffdbd46da71f059bd8a0975579397"
+}

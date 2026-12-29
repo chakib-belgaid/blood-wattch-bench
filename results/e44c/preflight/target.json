@@ -1,0 +1,19 @@
+{
+  "arch": "x86_64",
+  "avx2": true,
+  "boot_id": "sha256:f4524df260a5928ce3aefa0e94309e877876635934858d2499ffc346b92f1a64",
+  "broker_core": [
+    0,
+    0
+  ],
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz",
+  "kernel": "7.0.0-44-generic",
+  "prepared_at": "2026-12-29T00:49:01.004435+00:00",
+  "rattle_revision": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "system": "Linux",
+  "target": "d50cc16b9eb8bf67219188f57b7617decdff4be3a819af26db6eb96ebd8b4f6a",
+  "worker_core": [
+    0,
+    2
+  ]
+}

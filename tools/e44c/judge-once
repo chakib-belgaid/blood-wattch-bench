@@ -1,0 +1,43 @@
+#!/usr/bin/python3 -I
+"""Fixed OCI invocation. The parent never reads or evaluates the submission."""
+
+import os
+import re
+import subprocess as sp
+import sys
+from pathlib import Path
+
+base = Path("/mnt/e44c")
+if os.geteuid() != 0 or len(sys.argv) != 3:
+    raise SystemExit("restricted judge invocation")
+identity, name = sys.argv[1:]
+if (
+    not re.fullmatch("e44c-[a-f0-9]{32}", name)
+    or identity != (base / "sealed").read_text().strip()
+):
+    raise SystemExit("incorrect judge identity")
+queues = sp.run(
+    [
+        "/usr/bin/systemctl",
+        "list-units",
+        "--no-pager",
+        "--no-legend",
+        "--state=activating,active,deactivating",
+        "labqueue*.service",
+    ],
+    capture_output=True,
+    timeout=4,
+    check=False,
+)
+if queues.returncode or queues.stdout.strip():
+    raise SystemExit("lab queue active or state unknown")
+runtime = [base / "runc", "--root", "/run/e44c-runc"]
+try:
+    result = sp.run(
+        [*runtime, "run", "--bundle", base / "judge", name], timeout=38, check=False
+    )
+except sp.TimeoutExpired:
+    sp.run([*runtime, "kill", name, "KILL"], timeout=2, check=False)
+    sp.run([*runtime, "delete", "--force", name], timeout=2, check=False)
+    raise
+raise SystemExit(result.returncode)

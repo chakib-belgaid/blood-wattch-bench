@@ -1,0 +1,109 @@
+task,lang,A,B,decision,median_A_over_B,4401,4402,4403
+backlog,blood,qwen4,glimmer,A faster,0.17444159078711002,0.17918789813655955,0.17444159078711002,0.12708325598562703
+backlog,blood,qwen4,inkling,A faster,0.11969309288814554,0.06568688538406131,0.12014027490892965,0.11969309288814554
+backlog,blood,qwen4,thinkingless,A faster,0.1638780751463306,0.1638780751463306,0.15069872932834713,0.16695078347657136
+backlog,blood,glimmer,inkling,A faster,0.6887134792043363,0.3665810362594976,0.6887134792043363,0.9418478615442675
+backlog,blood,glimmer,thinkingless,unresolved,0.9145599499216107,0.9145599499216107,0.8638921982330527,1.3137118826688963
+backlog,blood,inkling,thinkingless,B faster,1.3948238736932685,2.4948370468193186,1.2543564549238948,1.3948238736932685
+backlog,rattle,qwen4,glimmer,insufficient coverage,,,,
+backlog,rattle,qwen4,inkling,insufficient coverage,,,,
+backlog,rattle,qwen4,thinkingless,insufficient coverage,,,,
+backlog,rattle,glimmer,inkling,A faster,0.35736979249448164,0.4966160776675305,0.35041547983558646,0.35736979249448164
+backlog,rattle,glimmer,thinkingless,A faster,0.5700416055701838,0.5700416055701838,0.3853519823226644,0.9886854483089438
+backlog,rattle,inkling,thinkingless,B faster,1.1478516930976395,1.1478516930976395,1.0997002258675046,2.7665613296742495
+backlog,rust,qwen4,glimmer,A faster,0.14351146423312583,0.14351146423312583,0.13529117376378635,0.1582840063379991
+backlog,rust,qwen4,inkling,A faster,0.1043016665223379,0.10108411899853713,0.1043016665223379,0.19250429192138369
+backlog,rust,qwen4,thinkingless,A faster,0.11667669787553742,0.11667669787553742,0.144106127578785,0.10929878684438137
+backlog,rust,glimmer,inkling,unresolved,0.7709421362878036,0.7043626761018339,0.7709421362878036,1.216195472777652
+backlog,rust,glimmer,thinkingless,unresolved,0.8130130822580354,0.8130130822580354,1.0651554241845018,0.6905232523050063
+backlog,rust,inkling,thinkingless,unresolved,1.154253497299867,1.154253497299867,1.3816282364761863,0.5677732467856749
+backlog,cpp,qwen4,glimmer,A faster,0.1412559573247464,0.1412559573247464,0.15359178480445193,0.13490731483681528
+backlog,cpp,qwen4,inkling,A faster,0.13402640328813073,0.13402640328813073,0.1036875922112419,0.16917040401339214
+backlog,cpp,qwen4,thinkingless,A faster,0.16112538266576187,0.11753787431060674,0.17763013572301775,0.16112538266576187
+backlog,cpp,glimmer,inkling,unresolved,0.9488194751319762,0.9488194751319762,0.6750855349669487,1.253975028841258
+backlog,cpp,glimmer,thinkingless,unresolved,1.156508051190177,0.8320914497105989,1.156508051190177,1.1943413362030082
+backlog,cpp,inkling,thinkingless,unresolved,0.9524442741947144,0.8769755169652889,1.7131281760418673,0.9524442741947144
+backlog,python,qwen4,glimmer,A faster,0.3739090025710884,0.3739090025710884,0.14384555585262176,0.48035150063750026
+backlog,python,qwen4,inkling,A faster,0.32624612504652634,0.32624612504652634,0.12773610139781766,0.5145132837355033
+backlog,python,qwen4,thinkingless,A faster,0.5479402566561336,0.5479402566561336,0.21461410339520473,0.7755373107624562
+backlog,python,glimmer,inkling,unresolved,0.8880086745863099,0.8725281359988108,0.8880086745863099,1.0711183020198025
+backlog,python,glimmer,thinkingless,B faster,1.4919759051512826,1.4654374537343695,1.4919759051512826,1.6145204287551906
+backlog,python,inkling,thinkingless,B faster,1.679530313434347,1.679530313434347,1.6801366336272991,1.50732223108381
+backlog,js,qwen4,glimmer,A faster,0.13865758376663154,0.18546607328814796,0.13352637069814588,0.13865758376663154
+backlog,js,qwen4,inkling,A faster,0.13630643384844288,0.1652653844250463,0.13630643384844288,0.11730814481593503
+backlog,js,qwen4,thinkingless,A faster,0.18083619629713749,0.21989005315060858,0.18083619629713749,0.16767909676409878
+backlog,js,glimmer,inkling,unresolved,0.8910814872770987,0.8910814872770987,1.020820330364417,0.8460276144244026
+backlog,js,glimmer,thinkingless,B faster,1.2093034669226033,1.1856079618884154,1.354310727923114,1.2093034669226033
+backlog,js,inkling,thinkingless,B faster,1.3305269818940006,1.3305269818940006,1.3266886323077498,1.4293900651757763
+union,blood,qwen4,glimmer,insufficient coverage,,,,
+union,blood,qwen4,inkling,insufficient coverage,,,,
+union,blood,qwen4,thinkingless,insufficient coverage,,,,
+union,blood,glimmer,inkling,unresolved,0.4469610170415496,0.25790480212766215,0.4469610170415496,1.1666272725144997
+union,blood,glimmer,thinkingless,unresolved,1.0296288980725865,1.2463667214278795,0.9621603596309044,1.0296288980725865
+union,blood,inkling,thinkingless,unresolved,2.152671760950154,4.832661940163998,2.152671760950154,0.8825688566780782
+union,rattle,qwen4,glimmer,A faster,0.3268281063932434,0.21050284270320965,0.3454526172306529,0.3268281063932434
+union,rattle,qwen4,inkling,insufficient coverage,,,,
+union,rattle,qwen4,thinkingless,A faster,0.12936621802703593,0.11647048985616097,0.3962133537724134,0.12936621802703593
+union,rattle,glimmer,inkling,insufficient coverage,,,,
+union,rattle,glimmer,thinkingless,unresolved,0.553296517807002,0.553296517807002,1.1469397943737922,0.39582341755938516
+union,rattle,inkling,thinkingless,insufficient coverage,,,,
+union,rust,qwen4,glimmer,A faster,0.18024900333341098,0.18024900333341098,0.15870678280035833,0.1871209226183959
+union,rust,qwen4,inkling,A faster,0.15497303183857264,0.15497303183857264,0.13258890754158126,0.192952667316744
+union,rust,qwen4,thinkingless,A faster,0.19316505090540564,0.16202375875473607,0.20572612542340085,0.19316505090540564
+union,rust,glimmer,inkling,unresolved,0.8597719209127344,0.8597719209127344,0.8354331503800221,1.0311656474152866
+union,rust,glimmer,thinkingless,unresolved,1.032300654584393,0.8988885139910413,1.296265489057197,1.032300654584393
+union,rust,inkling,thinkingless,unresolved,1.045496476596701,1.045496476596701,1.551608873154664,1.0011007030460637
+union,cpp,qwen4,glimmer,A faster,0.2085339143669073,0.6997084304533765,0.2085339143669073,0.197950441404419
+union,cpp,qwen4,inkling,A faster,0.1800739354449403,0.7697679023423871,0.1800739354449403,0.17166252294380632
+union,cpp,qwen4,thinkingless,A faster,0.3060149723485505,0.5488314074608386,0.23422379590060982,0.3060149723485505
+union,cpp,glimmer,inkling,unresolved,0.8671994956206961,1.1001266653934918,0.8635234992429444,0.8671994956206961
+union,cpp,glimmer,thinkingless,unresolved,1.12319282267201,0.7843715804670567,1.12319282267201,1.5459171001460525
+union,cpp,inkling,thinkingless,unresolved,1.3007090411050992,0.7129829729074912,1.3007090411050992,1.782654519465058
+union,python,qwen4,glimmer,A faster,0.12383843229312705,0.14904029284528222,0.11482858639092053,0.12383843229312705
+union,python,qwen4,inkling,A faster,0.12042806081611543,0.12042806081611543,0.10876908341951778,0.1908532287266161
+union,python,qwen4,thinkingless,A faster,0.16192564303669582,0.16067729446973364,0.16192564303669582,0.21800297286951828
+union,python,glimmer,inkling,unresolved,0.9472300133455107,0.8080235117434386,0.9472300133455107,1.5411470025303955
+union,python,glimmer,thinkingless,B faster,1.4101509748229317,1.078079567627606,1.4101509748229317,1.7603822079522344
+union,python,inkling,thinkingless,B faster,1.334218066627144,1.334218066627144,1.4887101917753174,1.1422545708241192
+union,js,qwen4,glimmer,A faster,0.1564856521469668,0.19968558391756078,0.15155543040372763,0.1564856521469668
+union,js,qwen4,inkling,A faster,0.19713025516129506,0.2594095707967618,0.1694022535668024,0.19713025516129506
+union,js,qwen4,thinkingless,A faster,0.2027833974390961,0.18911241542814133,0.2535127536951332,0.2027833974390961
+union,js,glimmer,inkling,B faster,1.2597337356919858,1.2990901281279164,1.1177577280835977,1.2597337356919858
+union,js,glimmer,thinkingless,unresolved,1.2958593625481254,0.9470509173372049,1.6727394922095635,1.2958593625481254
+union,js,inkling,thinkingless,unresolved,1.0286771925150482,0.7290109414517485,1.496513466364026,1.0286771925150482
+retry,blood,qwen4,glimmer,insufficient coverage,,,,
+retry,blood,qwen4,inkling,insufficient coverage,,,,
+retry,blood,qwen4,thinkingless,insufficient coverage,,,,
+retry,blood,glimmer,inkling,insufficient coverage,,,,
+retry,blood,glimmer,thinkingless,insufficient coverage,,,,
+retry,blood,inkling,thinkingless,insufficient coverage,,,,
+retry,rattle,qwen4,glimmer,insufficient coverage,,,,
+retry,rattle,qwen4,inkling,insufficient coverage,,,,
+retry,rattle,qwen4,thinkingless,insufficient coverage,,,,
+retry,rattle,glimmer,inkling,insufficient coverage,,,,
+retry,rattle,glimmer,thinkingless,insufficient coverage,,,,
+retry,rattle,inkling,thinkingless,insufficient coverage,,,,
+retry,rust,qwen4,glimmer,insufficient coverage,,,,
+retry,rust,qwen4,inkling,insufficient coverage,,,,
+retry,rust,qwen4,thinkingless,insufficient coverage,,,,
+retry,rust,glimmer,inkling,insufficient coverage,,,,
+retry,rust,glimmer,thinkingless,insufficient coverage,,,,
+retry,rust,inkling,thinkingless,insufficient coverage,,,,
+retry,cpp,qwen4,glimmer,insufficient coverage,,,,
+retry,cpp,qwen4,inkling,insufficient coverage,,,,
+retry,cpp,qwen4,thinkingless,insufficient coverage,,,,
+retry,cpp,glimmer,inkling,insufficient coverage,,,,
+retry,cpp,glimmer,thinkingless,insufficient coverage,,,,
+retry,cpp,inkling,thinkingless,insufficient coverage,,,,
+retry,python,qwen4,glimmer,insufficient coverage,,,,
+retry,python,qwen4,inkling,insufficient coverage,,,,
+retry,python,qwen4,thinkingless,insufficient coverage,,,,
+retry,python,glimmer,inkling,insufficient coverage,,,,
+retry,python,glimmer,thinkingless,insufficient coverage,,,,
+retry,python,inkling,thinkingless,insufficient coverage,,,,
+retry,js,qwen4,glimmer,insufficient coverage,,,,
+retry,js,qwen4,inkling,insufficient coverage,,,,
+retry,js,qwen4,thinkingless,insufficient coverage,,,,
+retry,js,glimmer,inkling,insufficient coverage,,,,
+retry,js,glimmer,thinkingless,insufficient coverage,,,,
+retry,js,inkling,thinkingless,insufficient coverage,,,,
